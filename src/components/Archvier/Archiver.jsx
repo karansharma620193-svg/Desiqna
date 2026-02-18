@@ -8,7 +8,7 @@ const CardComponent = () => {
     imageSrc: "https://res.cloudinary.com/derywmjpv/image/upload/v1767514902/Anya_kuiyzi.png",
     content: "Kumar K student cracks OffCampus Adobe SDE internship offer after 8 months of high level DSA + OA + CP training and 1-1 Mentorship",
     student: "Anya Sharma",
-    companyLogo: "https://logos-world.net/wp-content/uploads/2020/06/Adobe-Emblem.png",
+    companyLogo: "https://imgs.search.brave.com/nD3yKjOY9c2xNAOXoGzR2sFxNjutwgRAjaqLjhWa1pA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/cy13b3JsZC5uZXQv/d3AtY29udGVudC91/cGxvYWRzLzIwMjAv/MDYvQWRvYmUtTG9n/by0xOTkzLTIwMTQt/NzAweDM5NC5wbmc",
   },
    {
     subtitle: "Service Based to 25LPA SDE Offer at Amazon",
@@ -46,7 +46,7 @@ const CardComponent = () => {
 
   {
     
-     imageSrc: 'https://res.cloudinary.com/de4ks8mkh/image/upload/v1762422404/WhatsApp_Image_2025-11-06_at_15.12.40_5f9aa3b3_ujhkba.jpg',
+     imageSrc: 'https://imgs.search.brave.com/5z8wlMkKBJC0d1vycRnemHMEvA38xVagWOSic6ENoJg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTAw/NDcxMjI0Mi9waG90/by9hLXlvdW5nLWlu/ZGlhbi13b21hbi13/b3JraW5nLWluLWEt/cmVzdGF1cmFudC5q/cGc_cz02MTJ4NjEy/Jnc9MCZrPTIwJmM9/T3lwUGQxUU1IYmRZ/UTFLQ1hxczF0Q1hK/eHBYZkNlc1p4SG5I/TXBxc240RT0',
     subtitle: 'SDE Offer Nutanix 60LPA', 
      content: 'Kumar K student cracks  60LPA SDE offer from Nutanix after 8 months of high level DSA + OA + CP training and 1-1 Mentorship',
      student:'Charul',
@@ -90,14 +90,14 @@ const CardComponent = () => {
     subtitle: 'Kumar K Student Cracks offer from Google!', 
      content: 'Kumar K Mentoring Student cracks  offer from Google after 8 months of advanced DSA(OA + CP) training',
      student:'Achyut Gupta ',
-     companyLogo:'https://logos-world.net/wp-content/uploads/2020/09/Google-Logo.png'
+     companyLogo:'https://imgs.search.brave.com/cuHY22aFSzcRM6cHiGZEgGw29EzGiTAhLjBfeo2NnlY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNzIv/Njc4LzE3Ni9zbWFs/bC9nb29nbGUtbG9n/by1pY29uLWZyZWUt/cG5nLnBuZw'
    },
    { 
     imageSrc: 'shivam.jpg',
     subtitle: 'Kumar K Student Cracks offer from Google!', 
      content: 'Kumar K Mentoring Student cracks  offer from Google after 8 months of advanced DSA(OA + CP) training',
      student:'Shivam Kumar',
-     companyLogo:'https://logos-world.net/wp-content/uploads/2020/09/Google-Logo.png'
+     companyLogo:'https://imgs.search.brave.com/cuHY22aFSzcRM6cHiGZEgGw29EzGiTAhLjBfeo2NnlY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNzIv/Njc4LzE3Ni9zbWFs/bC9nb29nbGUtbG9n/by1pY29uLWZyZWUt/cG5nLnBuZw'
    },
    { imageSrc: 'sunpreet.jpg',
     subtitle: 'SDE Offer Off Campus from Xperi Inc!', 
@@ -293,7 +293,7 @@ const CardComponent = () => {
      subtitle: 'Tier-3 College to Off-Campus SDE Offer from Swiggy', 
       content: 'Kumar K  student cracks  28LPA  BNY Mellon SDE Offer   ',
       student:' ANIMESH KUMAR KAR',
-      companyLogo:'./CompanyLogo/Swiggy.png'
+      companyLogo:'https://imgs.search.brave.com/HfsO2ZP2X7NNxLKqb_GjsI3u3QRcelkppzwI-FSisdA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuc2Vla2xvZ28u/Y29tL2xvZ28tcG5n/LzMwLzIvYm55LW1l/bGxvbi1sb2dvLXBu/Z19zZWVrbG9nby0z/MDQwOTcucG5n'
     
     },
     { 
@@ -307,7 +307,7 @@ const CardComponent = () => {
       imageSrc: '/Achiever/Suraj.jpg',
       content: ' Kumar K Student cracks Intel 23LPA offer  after 8 months of training for FAANG ',
       student:'Suraj Singh.',
-      companyLogo:'https://th.bing.com/th/id/R.8e8e5d3e0b38ecd0688082625bbf1591?rik=KXVMRQZ4DisUpA&riu=http%3a%2f%2fpurepng.com%2fpublic%2fuploads%2flarge%2fpurepng.com-intel-logologobrand-logoiconslogos-251519939644r68ft.png&ehk=jBzDgPyZuKWPCApTheGKUI2UkgluVE%2bhStxECioQ3lg%3d&risl=&pid=ImgRaw&r=0'
+      companyLogo:'https://imgs.search.brave.com/gU0snLcTdY9qWucFWm7CNm3h6zsLtjG4oQ3oHkIIWKA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/cG5nYWxsLmNvbS93/cC1jb250ZW50L3Vw/bG9hZHMvMTMvSW50/ZWwtTG9nby1QTkct/UGhvdG9zLnBuZw'
     },
    
     { imageSrc: '/Achiever/prastuti Mazumdar.jpeg',
@@ -713,7 +713,7 @@ const CardComponent = () => {
     
     
     },
-    { imageSrc: 'https://res.cloudinary.com/de4ks8mkh/image/upload/v1762423031/WhatsApp_Image_2025-11-06_at_15.26.43_c5f8d4a7_rvyvrn.jpg',
+    { imageSrc: 'https://imgs.search.brave.com/B5WyGvN69ej0Do0FangPXWWErFwF1zhFSOmOpnQ0s34/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTM1/NDg0MjYwMi9waG90/by9wb3J0cmFpdC1v/Zi1hLXlvdW5nLWJ1/c2luZXNzd29tYW4t/d29ya2luZy1vbi1h/LWxhcHRvcC1pbi1h/bi1vZmZpY2UuanBn/P3M9NjEyeDYxMiZ3/PTAmaz0yMCZjPWtm/UDFnMjcxMlJpYXhz/RHJpSXhGbzM2M0FS/bGFMMkQ1OTFzLTIy/Q25Jbzg9',
      subtitle: 'Tier-3 College to 28 LPA SDE Offer OFF Campus',
       content: 'On 12th October Student cracked 18 LPA SDE Offer at Barclays! ',
       student:'Saniya Inamdar',
