@@ -6,7 +6,7 @@ export const data = {
     company: "https://www.vectorlogo.zone/logos/google/google-tile.svg",
     student: "Watch Video",
     video: "https://www.youtube.com/shorts/W0lWXMxMbfM",
-    img: "https://res.cloudinary.com/derywmjpv/image/upload/v1767514903/goo1_utpvum.png",
+    img: "./Photo/4.png",
   },
 
   user1: {
@@ -18,7 +18,7 @@ export const data = {
     student: "Watch Post",
     video:
       "https://www.linkedin.com/posts/kumark1_dsa-rippling-activity-7414314567738236929-Eh4P/",
-    img: "https://res.cloudinary.com/derywmjpv/image/upload/v1769867409/WhatsApp_Image_2026-01-31_at_7.18.34_PM_dewq8m.jpg",
+    img: "./Photo/Rippling.png",
   },
 
   user2: {
@@ -29,7 +29,7 @@ export const data = {
       "https://static.vecteezy.com/system/resources/previews/018/911/396/non_2x/microsoft-logo-editorial-free-vector.jpg",
     student: "Watch Video",
     video: "https://www.youtube.com/embed/n8xrsch5Ims",
-    img: "https://res.cloudinary.com/derywmjpv/image/upload/v1768379052/n8xrsch5Ims-HD_ea7pa6.jpg",
+    img: "./Photo/Microsoft.png",
   },
 
   user3: {
@@ -37,10 +37,10 @@ export const data = {
     p: "Tier-3 College to Google + Amazon Internship",
     h1: "Kumar K Mentoring Student cracked SDE- Internship Offer from Google and Amazon after 8 months of advanced DSA(OA + CP + System Design) training.",
     company:
-      "https://1000logos.net/wp-content/uploads/2016/10/Amazon-Logo-2000x500.png",
+      "https://imgs.search.brave.com/zfPLP_W_N3m2PT5ktOLyW1WZgBmSGfzAAiL8VeA4SuY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wMTMv/NzYwLzk1MC9zbWFs/bC9jb2xvdXJmdWwt/Z29vZ2xlLXRleHQt/bG9nby1vbi1kYXJr/LWJhY2tncm91bmQt/ZnJlZS12ZWN0b3Iu/anBn",
     student: "Watch Video",
     video: "https://www.youtube.com/shorts/imTzPWC9CPo",
-    img: "https://res.cloudinary.com/derywmjpv/image/upload/v1767514904/amazon2_d0mack.png",
+    img: "./Photo/google2.png",
   },
 
   user4: {
@@ -48,11 +48,11 @@ export const data = {
     p: "Tier-3 College to OffCampus SDE- Internship Offer from Adobe",
     h1: "Kumar K student cracks OffCampus Adobe SDE internship offer after 8 months of high level DSA + OA + CP training and 1-1 Mentorship",
     company:
-      "https://logos-world.net/wp-content/uploads/2020/06/Adobe-Logo.png",
+      "https://imgs.search.brave.com/W8Uk6TJWmp1G4RKVc2C9Pfi7iWchZ-tldGL1aUwWbC8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9hc3Nl/dHMuc3RpY2twbmcu/Y29tL3RodW1icy82/MmE0YzA2NmZkZWUx/NWQyOTA1MDA3YzAu/cG5n",
     student: "Anya Sharma (View Post)",
     video:
       "https://www.linkedin.com/posts/kumark1_ramram-kumark-student-activity-7367179005877313538-Ch7z/",
-    img: "https://res.cloudinary.com/derywmjpv/image/upload/v1767514902/Anya_kuiyzi.png",
+    img: "./Photo/1.png",
   },
 
   user5: {
@@ -63,7 +63,7 @@ export const data = {
     student: "Vyom Goyal (View Post)",
     video:
       "https://www.linkedin.com/posts/vyom-goyal-09ab5b246_learningjourney-dsa-codingjourney-activity-7387405007480025088-vthk",
-    img: "https://res.cloudinary.com/derywmjpv/image/upload/v1767514903/vyom1_q3jkxz.png",
+    img: "./Photo/3.png",
   },
 
   user6: {
@@ -73,14 +73,15 @@ export const data = {
     company: "https://tse2.mm.bing.net/th/id/OIP.ynG9bDG-UKi5-HizOP8UeQHaHa",
     student: "Watch Video",
     video: "https://www.youtube.com/watch?v=6pkkepj5XlQ",
-    img: "https://res.cloudinary.com/derywmjpv/image/upload/v1767513188/maxresdefault_2_d4y3qs.jpg",
+    img: "./Photo/Dev.png",
   },
 
   user7: {
     id: 7,
     p: "Student cracks 27 Lakhs/Year SDE-offer from Qualcomm",
     h1: "Kumar K Mentoring Student cracked Off-Campus Full-Time SDE offer from Qualcomm after 8 months of advanced DSA(OA + CP + System Design) training.",
-    company: "https://assets.stickpng.com/images/62bb1fb6b6173d51dfc474b2.png",
+    company:
+      "https://imgs.search.brave.com/MB8cEOLDe-FUSR8OrCjmKqmDpw-LyxSaRBI9zrKY4Ak/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMuY2RubG9nby5j/b20vbG9nb3MvcS82/MS9xdWFsY29tbS5z/dmc",
     student: "Watch Video",
     video: "https://www.youtube.com/watch?v=q9yByJgWV6M",
     img: "https://img.youtube.com/vi/q9yByJgWV6M/maxresdefault.jpg",
@@ -95,7 +96,7 @@ export const data = {
     student: "Revanth Srinivasa Reddy (Watch Post)",
     video:
       "https://www.linkedin.com/posts/kumark1_commvault-coding-activity-7401655430009282561-32Z4",
-    img: "https://res.cloudinary.com/derywmjpv/image/upload/v1767514903/Revanth1_pw6ph9.png",
+    img: "./Photo/Reventh.png",
   },
 
   user9: {

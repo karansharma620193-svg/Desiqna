@@ -16,7 +16,7 @@ export const data = {
     student: "Sai Harsha",
     company:
       "https://www.linkedin.com/posts/kumark1_dsa-icpc-activity-7397638767358119936-IwL7",
-    img: "https://res.cloudinary.com/derywmjpv/image/upload/v1767509233/WhatsApp_Image_2025-11-27_at_14.20.20_43faf963_enrbok.jpg",
+    img: "./Photo/coding1.png",
   },
 
   user2: {

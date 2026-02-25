@@ -19,7 +19,7 @@ const YouTubeEmbed1 = () => {
           >
             {/* Preview Image — fills the aspect container */}
             <img
-              src="https://res.cloudinary.com/derywmjpv/image/upload/v1768379052/n8xrsch5Ims-HD_ea7pa6.jpg"
+              src="./Photo/6.png"
               alt="Video Preview"
               className="w-full h-full object-cover"
               loading="lazy"

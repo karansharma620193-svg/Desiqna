@@ -5,7 +5,7 @@ const CardComponent = () => {
   const data = [
     {
      subtitle: "Tier-3 College to OffCampus SDE- Internship Offer from Adobe",
-    imageSrc: "https://res.cloudinary.com/derywmjpv/image/upload/v1767514902/Anya_kuiyzi.png",
+    imageSrc: "./Photo/1.png",
     content: "Kumar K student cracks OffCampus Adobe SDE internship offer after 8 months of high level DSA + OA + CP training and 1-1 Mentorship",
     student: "Anya Sharma",
     companyLogo: "https://imgs.search.brave.com/nD3yKjOY9c2xNAOXoGzR2sFxNjutwgRAjaqLjhWa1pA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/cy13b3JsZC5uZXQv/d3AtY29udGVudC91/cGxvYWRzLzIwMjAv/MDYvQWRvYmUtTG9n/by0xOTkzLTIwMTQt/NzAweDM5NC5wbmc",
@@ -15,12 +15,12 @@ const CardComponent = () => {
     content: "Kumar K Mentoring Student cracks off-campus SDE-offer from Amazon after 8 months of advanced DSA(OA + CP) training",
     companyLogo:"https://imgs.search.brave.com/we4J9Nce1CapScBva4Ygw_EXcYv5Jcson02x0CePSjs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly8xMDAw/bG9nb3MubmV0L3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDE2LzEw/L0FtYXpvbi1Mb2dv/LTIwMDAtNTAweDI4/MS5wbmc",
     student: "Aman Advani",
-    imageSrc: "https://res.cloudinary.com/derywmjpv/image/upload/v1767510882/maxresdefault_xlbm48.jpg",
+    imageSrc: "./Photo/Amazon1.png",
 },
     
     {
     
-     imageSrc: 'https://res.cloudinary.com/derywmjpv/image/upload/v1767514903/vyom1_q3jkxz.png',
+     imageSrc: './Photo/3.png',
     subtitle: 'SDE Offer Amazon', 
      content: 'Kumar K student cracks  Off campus Amazon  SDE  internship offer after 8 months of high level DSA + OA + CP training and 1-1 Mentorship',
      student:'Vyom Goyal',
@@ -29,7 +29,7 @@ const CardComponent = () => {
    },
 
     {
-     imageSrc: 'https://res.cloudinary.com/derywmjpv/image/upload/v1767514903/goo1_utpvum.png',
+     imageSrc: './Photo/4.png',
     subtitle: "Tier-4 College to OffCampus SDE- Internship Offer from Google",
     content: "Kumar K Mentoring Student cracked Off-Campus SDE- Internship Offer from Google after 8 months of advanced DSA(OA + CP + System Design) training.",
     student:'Yashasvi Sharma',
@@ -37,7 +37,7 @@ const CardComponent = () => {
   },
 
    {
-     imageSrc: 'https://res.cloudinary.com/derywmjpv/image/upload/v1767514904/amazon2_d0mack.png',
+     imageSrc: './Photo/google2.png',
     subtitle: "Tier-3 College to Google + Amazon Internship",
     content: "Kumar K Mentoring Student cracked  SDE- Internship Offer from Google  and Amazon after 8 months of advanced DSA(OA + CP + System Design) training.",
     student:'Vivek Haldar',
@@ -66,8 +66,8 @@ const CardComponent = () => {
 
 
    { 
-    imageSrc: 'https://res.cloudinary.com/derywmjpv/image/upload/v1767514903/Revanth1_pw6ph9.png',
-    subtitle: 'SDE Offer Off Campus from Commvault!', 
+    imageSrc: './Photo/Reventh.png',
+    subtitle: 'SDE Offer Off Campus from Commvault!',
      content: 'Kumar K Mentoring Student cracked Off-Campus Full-Time SDE offer from Commvault after 8 months of advanced DSA(OA + CP + System Design) training',
      student:'Revanth Srinivasa',
      companyLogo:'https://imgs.search.brave.com/wYcxhhIBOX7VMDl_JYaJTpHI2GW_yZb6gVSEpElgD0c/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuZzJjcm93ZC5j/b20vdXBsb2Fkcy9w/cm9kdWN0L2ltYWdl/LzczZTkyYWQzOTA1/NDNkOGQyOTIwZGEx/YjNhYzc3OTRkL2Nv/bW12YXVsdC1jbG91/ZC5wbmc'

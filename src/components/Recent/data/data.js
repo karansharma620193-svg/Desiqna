@@ -7,7 +7,7 @@ export const data = {
       "https://imgs.search.brave.com/we4J9Nce1CapScBva4Ygw_EXcYv5Jcson02x0CePSjs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly8xMDAw/bG9nb3MubmV0L3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDE2LzEw/L0FtYXpvbi1Mb2dv/LTIwMDAtNTAweDI4/MS5wbmc",
     student: "Aman Advani (Watch video)",
     video: "https://www.youtube.com/watch?v=8awJisQrdmQ",
-    img: "https://res.cloudinary.com/derywmjpv/image/upload/v1767510882/maxresdefault_xlbm48.jpg",
+    img: "./Photo/2.png",
   },
 
   user1: {
@@ -19,7 +19,7 @@ export const data = {
     student: "Rohit Rana (Watch video)",
     video:
       "https://www.linkedin.com/posts/kumark1_amazon-dsa-coding-activity-7409586751507333120-_Xh2",
-    img: "https://res.cloudinary.com/derywmjpv/image/upload/v1768805393/WhatsApp_Image_2026-01-18_at_10.10.52_PM_zel3bw.jpg",
+    img: "./Photo/RohitRana.png",
   },
 
   user2: {
@@ -30,7 +30,7 @@ export const data = {
       "https://static.startuptalky.com/2021/06/coindcx-logo-startuptalky.jpg",
     student: "Jatin (Watch Video)",
     video: "https://www.youtube.com/watch?v=7MVwBpWFkwQ",
-    img: "https://res.cloudinary.com/derywmjpv/image/upload/v1767509233/WhatsApp_Image_2025-11-29_at_11.26.50_dec03bf1_mfqj6m.jpg",
+    img: "./Photo/Remote.png",
   },
 
   user3: {
@@ -38,11 +38,11 @@ export const data = {
     p: "Service Based to 28LPA SDE Offer at Morgan Stanley",
     h1: "From a 1-year gap & unemployment to an off-campus SDE offer at Morgan Stanley after 8 months of advanced DSA (OA + CP + System Design)",
     company:
-      "https://logos-world.net/wp-content/uploads/2021/04/Morgan-Stanley-Logo.png",
+      "https://imgs.search.brave.com/EVaPpzlQjDXqI3KZl2MpEsv2vLizUyD9c4e_IEGD9qg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jb21w/YW55bG9nb3Mub3Jn/L3dwLWNvbnRlbnQv/dXBsb2Fkcy8yMDI1/LzA3L01vcmdhbi1T/dGFubGV5LTIwMDEt/MzAweDE2OS5wbmc",
     student: "Shreyash Mahalle (Watch post)",
     video:
       "https://www.linkedin.com/posts/shreyash-mahalle-794301220_morganstanley-softwaredeveloper-newbeginning-activity-7317086165361221632-9q2y",
-    img: "https://res.cloudinary.com/derywmjpv/image/upload/v1767510941/1744529284977_gw14zr.jpg",
+    img: "./Photo/Morgan.png",
   },
 
   user4: {

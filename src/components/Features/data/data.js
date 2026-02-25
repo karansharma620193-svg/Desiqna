@@ -14,7 +14,7 @@ export const data = {
     h1: "Student cracks Off Campus SDE Offers from Meesho  after 8 months of FAANG level DSA(OA + Interview) Training with us!",
     student: "Jaydip",
     company: "Meesho",
-    img: "https://res.cloudinary.com/derywmjpv/image/upload/v1767510573/WhatsApp_Image_2026-01-04_at_12.39.05_PM_blganm.jpg",
+    img: "./Photo/JaydipCourse-1.png",
   },
   user2: {
     id: 2,

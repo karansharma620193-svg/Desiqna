@@ -278,7 +278,7 @@ function HeroSection() {
               <img
                 className="object-cover object-center rounded-md shadow-lg transition-transform duration-500 transform hover:scale-105"
                 alt="hero"
-                src="https://res.cloudinary.com/derywmjpv/image/upload/v1767509204/WhatsApp_Image_2025-11-26_at_20.06.59_10503e62_kx3kxx.jpg"
+                src="./Photo/Banner.png"
               />
               <YouTubeEmbed />
               <YouTubeEmbed1/>
