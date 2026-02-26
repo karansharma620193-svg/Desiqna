@@ -20,7 +20,7 @@ const CardComponent = () => {
     
     {
     
-     imageSrc: './Photo/3.png',
+     imageSrc: './Photo/Amazon1.jpeg',
     subtitle: 'SDE Offer Amazon', 
      content: 'Kumar K student cracks  Off campus Amazon  SDE  internship offer after 8 months of high level DSA + OA + CP training and 1-1 Mentorship',
      student:'Vyom Goyal',

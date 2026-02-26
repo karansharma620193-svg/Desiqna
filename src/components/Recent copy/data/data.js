@@ -63,7 +63,7 @@ export const data = {
     student: "Vyom Goyal (View Post)",
     video:
       "https://www.linkedin.com/posts/vyom-goyal-09ab5b246_learningjourney-dsa-codingjourney-activity-7387405007480025088-vthk",
-    img: "./Photo/3.png",
+    img: "./Photo/Amazon1.jpeg",
   },
 
   user6: {
