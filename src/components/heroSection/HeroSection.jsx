@@ -144,7 +144,7 @@ function HeroSection() {
                   </div>
                 </li>
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
-                  <div className="flex items-start">
+                  <div className="flex items-start">npm run
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
                     Price after 5th March - {"    "}
             
