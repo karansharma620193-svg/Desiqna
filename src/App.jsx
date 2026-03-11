@@ -8,8 +8,19 @@ import Curriculum from './components/Curriculum/Curriculum';
 import ScrollToTop from './components/ArrowScroll/Arrow';
 import Archiver from './components/Archvier/Archiver';
 import Footer from './components/footer/Footer';
+import { useEffect } from 'react';
 
 const App = () => {
+ useEffect(() => {
+    const version = "1.0.2"; // change this whenever you deploy
+
+    const storedVersion = localStorage.getItem("app_version");
+
+    if (storedVersion !== version) {
+      localStorage.setItem("app_version", version);
+      window.location.reload(true);
+    }
+  }, []);
 
   return (
     <>
