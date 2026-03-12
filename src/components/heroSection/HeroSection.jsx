@@ -138,7 +138,7 @@ function HeroSection() {
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                     Special Discounted offer valid till March 12 -{"    "}
+                     Special Discount offer valid till March 12 -{"    "}
                                       
                     <span className="text-r ed-500 text-2xl ml-2">₹3280 </span>
                   </div>
