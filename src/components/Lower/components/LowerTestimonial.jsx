@@ -123,12 +123,12 @@ const testimonialData = [
   // ⭐ IMAGE TESTIMONIAL #2
 
  
-    {
-    name: "Dec Student",
-    profile: "#",
-    isImage: true,
-    image: "./testimonials/1.jpeg" // Replace with actual image URL
-  },
+  //   {
+  //   name: "Dec Student",
+  //   profile: "#",
+  //   isImage: true,
+  //   image: "./testimonials/1.jpeg" // Replace with actual image URL
+  // },
   {
     name: "Dec Student",
     profile: "#",
