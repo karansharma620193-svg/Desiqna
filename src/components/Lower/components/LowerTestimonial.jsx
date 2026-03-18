@@ -127,47 +127,42 @@ const testimonialData = [
     name: "Dec Student",
     profile: "#",
     isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1766838966/WhatsApp_Image_2025-12-27_at_10.20.58_AM_ogsi1h.jpg" // Replace with actual image URL
+    image: "./testimonials/1.jpeg" // Replace with actual image URL
   },
   {
     name: "Dec Student",
     profile: "#",
     isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1768136930/fresh5_t9fhpb.jpg" // Replace with actual image URL
+    image: "./testimonials/2.jpeg" // Replace with actual image URL
   },
   
   {
     name: "Dec Student",
     profile: "#",
     isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1767509231/12_qkezvi.jpg" // Replace with actual image URL
+    image: "./testimonials/3.jpeg" // Replace with actual image URL
   },
   {
     name: "Dp Student",
     profile: "#",
     isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1767509232/13_wrmphy.jpg" // Replace with actual image URL
+    image: "./testimonials/4.jpeg" // Replace with actual image URL
   },
 
     {
     name: "Dp Student",
     profile: "#",
     isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1767509233/22_jzxzfn.jpg" // Replace with actual image URL
+    image: "./testimonials/5.jpeg" // Replace with actual image URL
   },
     {
     name: "Dp Student",
     profile: "#",
     isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1767509233/WhatsApp_Image_2025-12-06_at_23.33.36_11b834b9_xgrcxn.jpg" // Replace with actual image URL
+    image: "./testimonials/6.jpeg" // Replace with actual image URL
   },
 
-   {
-    name: "Dp Student",
-    profile: "#",
-    isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1767894391/fresh2_qdg0js.jpg" // Replace with actual image URL
-  },
+  
   {
     name: "Nishant",
     profile: "https://www.linkedin.com/in/nishant-rai-sde/",
@@ -176,119 +171,119 @@ const testimonialData = [
   },
 
 
- {
-    name: "Dp Student",
-    profile: "#",
-    isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1767618048/WhatsApp_Image_2026-01-05_at_3.10.30_PM_wshhhm.jpg" // Replace with actual image URL
-  },
-   {
-    name: "Dp Student",
-    profile: "#",
-    isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1767618048/WhatsApp_Image_2026-01-05_at_3.10.28_PM_tr9kui.jpg" // Replace with actual image URL
-  },
-   {
-    name: "Dp Student",
-    profile: "#",
-    isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1767618048/WhatsApp_Image_2026-01-05_at_3.10.32_PM_o0frgw.jpg" // Replace with actual image URL
-  },
-  {
-    name: "Dp Student",
-    profile: "#",
-    isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1767708152/WhatsApp_Image_2026-01-06_at_7.28.19_PM_uzi6pu.jpg" // Replace with actual image URL
-  },
-   {
-    name: "Dp Student",
-    profile: "#",
-    isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1767708152/WhatsApp_Image_2026-01-06_at_7.28.19_PM_uzi6pu.jpg" // Replace with actual image URL
-  },
+//  {
+//     name: "Dp Student",
+//     profile: "#",
+//     isImage: true,
+//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1767618048/WhatsApp_Image_2026-01-05_at_3.10.30_PM_wshhhm.jpg" // Replace with actual image URL
+//   },
+//    {
+//     name: "Dp Student",
+//     profile: "#",
+//     isImage: true,
+//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1767618048/WhatsApp_Image_2026-01-05_at_3.10.28_PM_tr9kui.jpg" // Replace with actual image URL
+//   },
+//    {
+//     name: "Dp Student",
+//     profile: "#",
+//     isImage: true,
+//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1767618048/WhatsApp_Image_2026-01-05_at_3.10.32_PM_o0frgw.jpg" // Replace with actual image URL
+//   },
+//   {
+//     name: "Dp Student",
+//     profile: "#",
+//     isImage: true,
+//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1767708152/WhatsApp_Image_2026-01-06_at_7.28.19_PM_uzi6pu.jpg" // Replace with actual image URL
+//   },
+//    {
+//     name: "Dp Student",
+//     profile: "#",
+//     isImage: true,
+//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1767708152/WhatsApp_Image_2026-01-06_at_7.28.19_PM_uzi6pu.jpg" // Replace with actual image URL
+//   },
 
-   {
-    name: "Dp Student",
-    profile: "#",
-    isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1768808522/WhatsApp_Image_2026-01-19_at_12.53.32_PM_efhk08.jpg" // Replace with actual image URL
-  },
+//    {
+//     name: "Dp Student",
+//     profile: "#",
+//     isImage: true,
+//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1768808522/WhatsApp_Image_2026-01-19_at_12.53.32_PM_efhk08.jpg" // Replace with actual image URL
+//   },
 
-{
-    name: "Dp Student",
-    profile: "#",
-    isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1767870442/fresh_xpqkve.jpg" // Replace with actual image URL
-  },
+// {
+//     name: "Dp Student",
+//     profile: "#",
+//     isImage: true,
+//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1767870442/fresh_xpqkve.jpg" // Replace with actual image URL
+//   },
 
-  {
-    name: "Dp Student",
-    profile: "#",
-    isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950797/Website/WhatsApp_Image_2026-02-01_at_12.07.23_PM_o9vnmb.jpg" // Replace with actual image URL
-  },
-    {
-    name: "Dp Student",
-    profile: "#",
-    isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950767/Website/3_eb0eae.jpg" // Replace with actual image URL
-  },
-   {
-    name: "Dp Student",
-    profile: "#",
-    isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950766/Website/WhatsApp_Image_2026-01-28_at_1.14.50_PM_bdzbug.jpg" // Replace with actual image URL
-  },
+//   {
+//     name: "Dp Student",
+//     profile: "#",
+//     isImage: true,
+//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950797/Website/WhatsApp_Image_2026-02-01_at_12.07.23_PM_o9vnmb.jpg" // Replace with actual image URL
+//   },
+//     {
+//     name: "Dp Student",
+//     profile: "#",
+//     isImage: true,
+//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950767/Website/3_eb0eae.jpg" // Replace with actual image URL
+//   },
+//    {
+//     name: "Dp Student",
+//     profile: "#",
+//     isImage: true,
+//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950766/Website/WhatsApp_Image_2026-01-28_at_1.14.50_PM_bdzbug.jpg" // Replace with actual image URL
+//   },
 
-   {
-    name: "Dp Student",
-    profile: "#",
-    isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950766/Website/2_hpbtz0.jpg" // Replace with actual image URL
-  },
- {
-    name: "Dp Student",
-    profile: "#",
-    isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950766/Website/2_hpbtz0.jpg" // Replace with actual image URL
-  },
+//    {
+//     name: "Dp Student",
+//     profile: "#",
+//     isImage: true,
+//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950766/Website/2_hpbtz0.jpg" // Replace with actual image URL
+//   },
+//  {
+//     name: "Dp Student",
+//     profile: "#",
+//     isImage: true,
+//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950766/Website/2_hpbtz0.jpg" // Replace with actual image URL
+//   },
  
-   {
-    name: "Dp Student",
-    profile: "#",
-    isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950766/Website/WhatsApp_Image_2026-01-28_at_10.53.16_PM_o7ihyh.jpg" // Replace with actual image URL
-  },
+//    {
+//     name: "Dp Student",
+//     profile: "#",
+//     isImage: true,
+//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950766/Website/WhatsApp_Image_2026-01-28_at_10.53.16_PM_o7ihyh.jpg" // Replace with actual image URL
+//   },
 
 
 
-   {
-    name: "Dp Student",
-    profile: "#",
-    isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1770231110/fresh2_ojskux.jpg" // Replace with actual image URL
-  },
+//    {
+//     name: "Dp Student",
+//     profile: "#",
+//     isImage: true,
+//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1770231110/fresh2_ojskux.jpg" // Replace with actual image URL
+//   },
 
-  {
-    name: "Dp Student",
-    profile: "#",
-    isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1770231111/fresh_tpvg3b.jpg" // Replace with actual image URL
-  },
+//   {
+//     name: "Dp Student",
+//     profile: "#",
+//     isImage: true,
+//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1770231111/fresh_tpvg3b.jpg" // Replace with actual image URL
+//   },
   
-{
-    name: "Dp Student",
-    profile: "#",
-    isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950766/Website/WhatsApp_Image_2026-01-29_at_12.44.37_PM_oji68a.jpg" // Replace with actual image URL
-  },
+// {
+//     name: "Dp Student",
+//     profile: "#",
+//     isImage: true,
+//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950766/Website/WhatsApp_Image_2026-01-29_at_12.44.37_PM_oji68a.jpg" // Replace with actual image URL
+//   },
 
-  {
-    name: "Dp Student",
-    profile: "#",
-    isImage: true,
-    image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950766/Website/REferral_xj08qc.jpg" // Replace with actual image URL
-  },
+//   {
+//     name: "Dp Student",
+//     profile: "#",
+//     isImage: true,
+//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950766/Website/REferral_xj08qc.jpg" // Replace with actual image URL
+//   },
   {
     name: "May Beginner Batch Student",
     profile: "#",
