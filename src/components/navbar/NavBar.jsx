@@ -34,7 +34,7 @@ export function Navbar() {
           <div className="flex items-center gap-2">
             <Sparkles className="w-5 h-5 text-yellow-300 animate-pulse" />
             <h1 className="text-center text-white text-sm sm:text-base font-semibold tracking-wide">
-              Each day a student Cracks 20+ LPA SDE offer in our program!
+              Each day a student Cracks  <a className='text-blue-500' href="https://www.linkedin.com/feed/update/urn:li:activity:7437168456405401600/">20+ LPA SDE offer </a> in our program!
             </h1>
             <Sparkles className="w-5 h-5 text-yellow-300 animate-pulse" />
           </div>

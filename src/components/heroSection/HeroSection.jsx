@@ -169,10 +169,19 @@ function HeroSection() {
                 
                   </div>
                 </li>
+
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                     Special Discount offer valid till March 18 -{"    "}
+             Each day a student Cracks  <a className='text-blue-500' href="https://www.linkedin.com/feed/update/urn:li:activity:7437168456405401600/">{" "} <span className="px-2">20+ LPA SDE offer</span> </a> in our program!
+                                      
+                
+                  </div>
+                </li>
+                <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
+                  <div className="flex items-start">
+                    <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
+                     Special Discount offer valid till March 19 -{"    "}
                                       
                     <span className="text-r ed-500 text-2xl ml-2">₹3280 </span>
                   </div>
@@ -180,7 +189,7 @@ function HeroSection() {
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                    Price after 18th March - {"    "}
+                    Price after 19th March - {"    "}
             
                     <span className="text-2xl ml-4 text-red-700">₹10000</span>
                     {"    "} {"    "}
