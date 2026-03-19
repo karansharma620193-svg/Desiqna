@@ -6,7 +6,7 @@ const Testimonials = () => {
     <div className="max-h-screen bg-gradient-to-r to-red-50 from-yellow-100 flex flex-col items-center justify-center py-5">
       <div className="w-full max-w-6xl mx-auto px-5 py-16 md:py-24 text-gray-800">
         
-        <div className="text-center max-w-xl  mx-auto">
+        <div className="text-center max-w-xl  mx-auto mt-10">
           <h1 className="text-4xl md:text-6xl font-bold mb-5 mt-24 text-black font-sans">
             What Students <br /> Are Saying
           </h1>

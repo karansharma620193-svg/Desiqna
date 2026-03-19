@@ -104,7 +104,7 @@ function HeroSection() {
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
                     <span>
-                      Separate Live training Cohort for Beginners vs
+                      Separate Daily Live training Cohort for Beginners vs
                       Intermediates{" "}
                     </span>
                   </div>
