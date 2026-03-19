@@ -118,7 +118,15 @@ function HeroSection() {
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                    <span> {data.ul5}</span>
+                    <span> 1-1 Personalized  <a  className="text-blue-500"href="https://www.youtube.com/watch?v=LMNoxPgQBP8">Mentoring </a> &  {" "}
+                    <a  className="text-blue-500" href="https://youtu.be/87C9bkJSkPI?si=ELsDbuVis06sonLY">Consulting</a> + Daily Live Training by Kumar K Sir (SDE @ Amazon)</span>
+                  </div>
+                </li>
+
+                <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
+                  <div className="flex items-start">
+                    <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
+                    <span> With hours of personalized 1-1 mentoring, Kumar K Sir works directly on your individual challenges — helping many students land high-paying tech offers.</span>
                   </div>
                 </li>
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
