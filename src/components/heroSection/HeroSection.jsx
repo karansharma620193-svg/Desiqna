@@ -141,6 +141,14 @@ function HeroSection() {
                     {data.ul4}
                   </div>
                 </li>
+
+                <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
+                  <div className="flex items-start">
+                    <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
+                    Review of <a className="text-blue-500 px-3" href="https://youtu.be/wuRmNNpYGMg?si=bHIe-eh9zLZ_jAqE">Live DSA Classes </a> by Kumar K Sir – <a className="text-blue-500 mr-2" href="https://www.linkedin.com/posts/komal-maurya-660ab3293_dsa-treedp-rerooting-ugcPost-7439965039094124544-oIES
+">Review 1</a> {" "} | {" "} <a  className="text-blue-500 ml-3" href="https://www.linkedin.com/posts/arindam-dinda-01b652284_when-the-solution-is-easy-but-the-question-activity-7435564510154801152-sJJg">Review 2</a>
+                  </div>
+                </li>
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
