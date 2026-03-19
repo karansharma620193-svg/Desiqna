@@ -164,7 +164,7 @@ function HeroSection() {
                   <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                 <a className="text-blue-500 px-2" href="https://www.youtube.com/post/UgkxikrDnVSJMvvS5mFYrfXckO8zOljfd0XJ">Job Referral Support</a> {"  "} of Top 200 companies available in cohort
+                 <a className="text-blue-500 px-1" href="https://www.youtube.com/post/UgkxikrDnVSJMvvS5mFYrfXckO8zOljfd0XJ">Job Referral Support</a> {"  "} of Top 200 companies available in cohort
                                       
                 
                   </div>
