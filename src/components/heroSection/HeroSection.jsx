@@ -129,12 +129,12 @@ function HeroSection() {
                     <span> With hours of personalized 1-1 mentoring, Kumar K Sir works directly on your individual challenges — helping many students land high-paying tech offers.</span>
                   </div>
                 </li>
-                <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
+                {/* <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
                     <span> {data.ul6}</span>
                   </div>
-                </li>
+                </li> */}
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
