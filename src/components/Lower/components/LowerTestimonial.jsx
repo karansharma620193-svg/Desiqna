@@ -6,8 +6,8 @@ const Testimonials = () => {
     <div className="max-h-screen bg-gradient-to-r to-red-50 from-yellow-100 flex flex-col items-center justify-center py-5">
       <div className="w-full max-w-6xl mx-auto px-5 py-16 md:py-24 text-gray-800">
         
-        <div className="text-center max-w-xl mx-auto">
-          <h1 className="text-4xl md:text-6xl font-bold mb-5 text-black font-sans">
+        <div className="text-center max-w-xl  mx-auto">
+          <h1 className="text-4xl md:text-6xl font-bold mb-5 mt-24 text-black font-sans">
             What Students <br /> Are Saying
           </h1>
         </div>
@@ -93,42 +93,7 @@ const SliderCard = ({ name, content, profile, image, isImage }) => {
 
 const testimonialData = [
   
-  {
-    name: "Aryan Rana",
-    profile: "https://www.linkedin.com/in/sudoaptrana2025/",
-    content:
-      "Before your lectures I struggled with recursion. Now I can think in a completely new way."
-  },
-  {
-    name: "Shashank Yadav",
-    profile: "https://www.linkedin.com/in/shashank-yadav-36b360239/",
-    content:
-      "Attended my first LeetCode contest today and solved 3 questions. Thanks to your amazing course!"
-  },
-  // ⭐ IMAGE TESTIMONIAL #1
- 
   
-  {
-    name: "Avjit",
-    profile: "https://www.linkedin.com/in/avijit-rana-3a57741bb/",
-    content:
-      "No one puts this much effort into students at this course price. Thanks sir, we will get great results."
-  },
-  {
-    name: "Tanishq Singh Rathore",
-    profile: "https://www.linkedin.com/in/tanishq-singh-rathore-825a03285/",
-    content:
-      "Your DP sessions are the best coding content I have ever seen."
-  },
-  // ⭐ IMAGE TESTIMONIAL #2
-
- 
-  //   {
-  //   name: "Dec Student",
-  //   profile: "#",
-  //   isImage: true,
-  //   image: "./testimonials/1.jpeg" // Replace with actual image URL
-  // },
   {
     name: "Dec Student",
     profile: "#",
@@ -164,138 +129,144 @@ const testimonialData = [
 
   
   {
-    name: "Nishant",
-    profile: "https://www.linkedin.com/in/nishant-rai-sde/",
-    content:
-      "Your hashing session with range update trick was next level. It made a very hard question so easy to visualize."
+     name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "./testimonials/7.jpeg" 
   },
-
-
-//  {
-//     name: "Dp Student",
-//     profile: "#",
-//     isImage: true,
-//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1767618048/WhatsApp_Image_2026-01-05_at_3.10.30_PM_wshhhm.jpg" // Replace with actual image URL
-//   },
-//    {
-//     name: "Dp Student",
-//     profile: "#",
-//     isImage: true,
-//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1767618048/WhatsApp_Image_2026-01-05_at_3.10.28_PM_tr9kui.jpg" // Replace with actual image URL
-//   },
-//    {
-//     name: "Dp Student",
-//     profile: "#",
-//     isImage: true,
-//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1767618048/WhatsApp_Image_2026-01-05_at_3.10.32_PM_o0frgw.jpg" // Replace with actual image URL
-//   },
-//   {
-//     name: "Dp Student",
-//     profile: "#",
-//     isImage: true,
-//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1767708152/WhatsApp_Image_2026-01-06_at_7.28.19_PM_uzi6pu.jpg" // Replace with actual image URL
-//   },
-//    {
-//     name: "Dp Student",
-//     profile: "#",
-//     isImage: true,
-//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1767708152/WhatsApp_Image_2026-01-06_at_7.28.19_PM_uzi6pu.jpg" // Replace with actual image URL
-//   },
-
-//    {
-//     name: "Dp Student",
-//     profile: "#",
-//     isImage: true,
-//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1768808522/WhatsApp_Image_2026-01-19_at_12.53.32_PM_efhk08.jpg" // Replace with actual image URL
-//   },
-
-// {
-//     name: "Dp Student",
-//     profile: "#",
-//     isImage: true,
-//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1767870442/fresh_xpqkve.jpg" // Replace with actual image URL
-//   },
-
-//   {
-//     name: "Dp Student",
-//     profile: "#",
-//     isImage: true,
-//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950797/Website/WhatsApp_Image_2026-02-01_at_12.07.23_PM_o9vnmb.jpg" // Replace with actual image URL
-//   },
-//     {
-//     name: "Dp Student",
-//     profile: "#",
-//     isImage: true,
-//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950767/Website/3_eb0eae.jpg" // Replace with actual image URL
-//   },
-//    {
-//     name: "Dp Student",
-//     profile: "#",
-//     isImage: true,
-//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950766/Website/WhatsApp_Image_2026-01-28_at_1.14.50_PM_bdzbug.jpg" // Replace with actual image URL
-//   },
-
-//    {
-//     name: "Dp Student",
-//     profile: "#",
-//     isImage: true,
-//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950766/Website/2_hpbtz0.jpg" // Replace with actual image URL
-//   },
-//  {
-//     name: "Dp Student",
-//     profile: "#",
-//     isImage: true,
-//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950766/Website/2_hpbtz0.jpg" // Replace with actual image URL
-//   },
- 
-//    {
-//     name: "Dp Student",
-//     profile: "#",
-//     isImage: true,
-//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950766/Website/WhatsApp_Image_2026-01-28_at_10.53.16_PM_o7ihyh.jpg" // Replace with actual image URL
-//   },
-
-
-
-//    {
-//     name: "Dp Student",
-//     profile: "#",
-//     isImage: true,
-//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1770231110/fresh2_ojskux.jpg" // Replace with actual image URL
-//   },
-
-//   {
-//     name: "Dp Student",
-//     profile: "#",
-//     isImage: true,
-//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1770231111/fresh_tpvg3b.jpg" // Replace with actual image URL
-//   },
+ {
+     name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "./testimonials/8.jpeg" 
+  },
+ {
+    name: "Dp Student",
+    profile: "#",
+    isImage: true,
   
-// {
-//     name: "Dp Student",
-//     profile: "#",
-//     isImage: true,
-//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950766/Website/WhatsApp_Image_2026-01-29_at_12.44.37_PM_oji68a.jpg" // Replace with actual image URL
-//   },
-
-//   {
-//     name: "Dp Student",
-//     profile: "#",
-//     isImage: true,
-//     image: "https://res.cloudinary.com/derywmjpv/image/upload/v1769950766/Website/REferral_xj08qc.jpg" // Replace with actual image URL
-//   },
-  {
-    name: "May Beginner Batch Student",
-    profile: "#",
-    content:
-      "I finally completed Beginner Plan. Festivals slowed me, but I never stopped. After joining your program, my DSA logic improved massively. Your structured approach fixed my fundamentals."
+      image: "./testimonials/9.jpeg" 
   },
-  {
-    name: "Beginner Plan Student",
+   {
+      name: "Dp Student",
     profile: "#",
-    content:
-      "Sir, your teaching style is crystal clear. I now understand DP, Graphs, Trees easily. This is the best beginner plan in the world. No other course matches your quality."
-  }
+    isImage: true,
+   
+      image: "./testimonials/10.jpeg" 
+  },
+   {
+     name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "./testimonials/11.jpeg" 
+  },
+   {
+      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "./testimonials/12.jpeg" 
+  },
+   {
+      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+   
+      image: "./testimonials/13.jpeg" 
+  },
+   {
+      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+
+      image: "./testimonials/14.jpeg" 
+  },
+   {
+      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "./testimonials/15.jpeg" 
+  },
+   {
+     name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "./testimonials/16.jpeg" 
+  },
+   {
+      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+   
+      image: "./testimonials/17.jpeg" 
+  },
+    {
+     name: "Dp Student",
+    profile: "#",
+    isImage: true,
+  
+      image: "./testimonials/18.jpeg" 
+  },
+    {
+      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "./testimonials/19.jpeg" 
+  },
+    {
+     name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "./testimonials/20.jpeg" 
+  },
+    {
+     name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "./testimonials/21.jpeg" 
+  },
+    {
+      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "./testimonials/22.jpeg" 
+  },
+    {
+      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "./testimonials/23.jpeg" 
+  },
+    {
+      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "./testimonials/24.jpeg" 
+  },
+    {
+      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "./testimonials/25.jpeg" 
+  },
+    {
+     name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "./testimonials/26.jpeg" 
+  },
+    {
+      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "./testimonials/27.jpeg" 
+  },
+    {
+      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "./testimonials/28.jpeg" 
+  },
+
 ];
 
 export default Testimonials;
