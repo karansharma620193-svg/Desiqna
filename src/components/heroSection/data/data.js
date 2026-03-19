@@ -10,7 +10,7 @@ export const data = {
   ul3: `851+ Hours Structured DSA Course (Online Assessments + Interviews + Competitive Programming) with 24/7 Doubt Support `,
   ul5: `1-1 Personalized Mentoring + Daily Live Training By Kumar K Sir(SDE @ Amazon)`,
   ul6: `Kumar K sir is going to resolve your personal issues in hours of personalized mentoring ; this is the reason why so students by now have gotten high paying offers.`,
-  ul4: `(Separate Dedicated Batches for College Students, Freshers, Working Professionals, and Non-IT Graduates — with a strong track record of selections across all categories.`,
+  ul4: `Separate Dedicated Batches for College Students, Freshers, Working Professionals, and Non-IT Graduates — with a strong track record of selections across all categories.`,
   button: "Enroll Now",
   button1: "Ask your Query",
   button2: "Call For Query",
