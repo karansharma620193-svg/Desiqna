@@ -104,7 +104,8 @@ function HeroSection() {
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
                     <span>
-                      Separate Dedicated Batches for College Students, Freshers, Working Professionals, and Non-IT Graduates — with a strong track record of selections across all categories.
+                      Separate Daily Live training Cohort for Beginners vs
+                      Intermediates{" "}
                     </span>
                   </div>
                 </li>
