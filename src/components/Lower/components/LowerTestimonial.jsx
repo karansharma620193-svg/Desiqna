@@ -265,6 +265,11 @@ const testimonialData = [
     profile: "#",
     isImage: true,
       image: "./testimonials/28.jpeg" 
+  }, {
+      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "./testimonials/29.jpeg" 
   },
 
 ];
