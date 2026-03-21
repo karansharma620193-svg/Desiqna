@@ -9,6 +9,7 @@ import ScrollToTop from './components/ArrowScroll/Arrow';
 import Archiver from './components/Archvier/Archiver';
 import Footer from './components/footer/Footer';
 import { useEffect } from 'react';
+import Details from './components/Details/Detail';
 
 const App = () => {
  useEffect(() => {
@@ -34,6 +35,7 @@ const App = () => {
       <Route path='/about' element={<About/>}/>
       <Route path="/Curriculum" element={<Curriculum/>}/>
       <Route path="/achiver" element={<Archiver/>}/>
+       <Route path="/Details" element={<Details/>}/>
 
       
     </Routes>

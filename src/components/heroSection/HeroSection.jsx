@@ -253,7 +253,7 @@ function HeroSection() {
                 {/* Program Details Button */}
                 <a
                   aria-label="program"
-                  href="https://desiqna-details-website.vercel.app/"
+                  href="Details/"
                   target="_blank"
                   rel="noopener noreferrer"
                 >

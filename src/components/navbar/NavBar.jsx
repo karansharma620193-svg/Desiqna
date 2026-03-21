@@ -16,6 +16,10 @@ const menuItems = [
     name: 'Top Achievers',
     href: '/achiver',
   },
+  {
+    name: 'Details',
+    href: '/Details',
+  },
 ]
 
 export function Navbar() {
