@@ -10,6 +10,7 @@ import Archiver from './components/Archvier/Archiver';
 import Footer from './components/footer/Footer';
 import { useEffect } from 'react';
 import Details from './components/Details/Detail';
+import NotFound from './components/NotFound/NotFound';
 
 const App = () => {
  useEffect(() => {
@@ -36,8 +37,7 @@ const App = () => {
       <Route path="/Curriculum" element={<Curriculum/>}/>
       <Route path="/achiver" element={<Archiver/>}/>
        <Route path="/Details" element={<Details/>}/>
-
-      
+      <Route path="*" element={<NotFound/>}/>
     </Routes>
     
 
