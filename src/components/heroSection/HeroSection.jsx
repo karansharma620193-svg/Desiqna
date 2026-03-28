@@ -1,4 +1,4 @@
-import { lazy, Suspense } from "react";
+5import { lazy, Suspense } from "react";
 const Page = lazy(() => import("../Features/page"));
 import { data } from "./data/data";
 import { FaWhatsapp } from "react-icons/fa";
@@ -181,7 +181,7 @@ function HeroSection() {
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                     Special Discount offer valid till March 24 -{"    "}
+                     Special Discount offer valid till March 27 -{"    "}
                                       
                     <span className="text-r ed-500 text-2xl ml-2">₹3280 </span>
                   </div>
@@ -189,7 +189,7 @@ function HeroSection() {
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                    Price after 24th March - {"    "}
+                    Price after 27th March - {"    "}
             
                     <span className="text-2xl ml-4 text-red-700">₹10000</span>
                     {"    "} {"    "}
