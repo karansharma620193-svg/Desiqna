@@ -1,4 +1,4 @@
-5import { lazy, Suspense } from "react";
+import { lazy, Suspense } from "react";
 const Page = lazy(() => import("../Features/page"));
 import { data } from "./data/data";
 import { FaWhatsapp } from "react-icons/fa";
