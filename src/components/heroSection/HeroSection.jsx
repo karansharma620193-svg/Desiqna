@@ -1,4 +1,4 @@
-import { lazy, Suspense } from "react";
+5import { lazy, Suspense } from "react";
 const Page = lazy(() => import("../Features/page"));
 import { data } from "./data/data";
 import { FaWhatsapp } from "react-icons/fa";
@@ -190,7 +190,7 @@ function HeroSection() {
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
                     Price after 29th March - {"    "}
-            
+          
                     <span className="text-2xl ml-4 text-red-700">₹10000</span>
                     {"    "} {"    "}
                   </div>
