@@ -161,14 +161,22 @@ function HeroSection() {
                 </li>
 
 
-                  <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
+                    <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                 <a className="text-blue-500 px-1" href="https://www.youtube.com/post/UgkxikrDnVSJMvvS5mFYrfXckO8zOljfd0XJ">Job Referral Support</a> {"  "} of Top 200 companies available in cohort
-                                      
+
+                   <p>System Design - <a className="text-blue-500 px-1" href="https://youtu.be/dtRsscVAEyo?si=cZkzDogc_cTmy5-Y"> Example1 </a> </p>
+                 <a className="text-blue-500 px-1" href="https://youtu.be/fCE0O16NazE?si=wYQX83JKq-vSgZCf"> Example2 </a> {"  "}
+                                     
                 
                   </div>
                 </li>
+
+                
+
+
+
+
 
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
@@ -181,7 +189,7 @@ function HeroSection() {
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                     Special Discount offer valid till April 24 -{"    "}
+                     Special Discount offer valid till April 26 -{"    "}
                                       
                     <span className="text-r ed-500 text-2xl ml-2">₹3280 </span>
                   </div>
@@ -189,7 +197,7 @@ function HeroSection() {
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                    Price after April 24 - {"    "}
+                    Price from May  - {"    "}
           
                     <span className="text-2xl ml-4 text-red-700">₹10000</span>
                     {"    "} {"    "}
