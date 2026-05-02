@@ -172,6 +172,17 @@ function HeroSection() {
                   </div>
                 </li>
 
+
+<li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
+                  <div className="flex items-start">
+                    <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
+
+                   <p>Low Level  Design - <a className="text-blue-500 px-1" href="https://youtu.be/hPD9x_Ps-MU?si=3_PwKhFB5h58g923"> Example </a> </p>
+               
+                
+                  </div>
+                </li>
+
                 
 
 
