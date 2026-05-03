@@ -296,6 +296,13 @@ const testimonialData = [
     isImage: true,
       image: "./testimonials/32.png" 
   },
+
+  {
+      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "./testimonials/33.jpeg" 
+  },
 ];
 
 export default Testimonials;

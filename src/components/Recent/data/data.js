@@ -13,6 +13,18 @@ export const data = {
   user1: {
     id: 1,
     p: "Service Based to 51LPA SDE Offer at Amazon",
+    h1: "Kumar K Mentoring Student cracks off-campus SDE-offer from Amazon after 8 months of advanced DSA(OA + CP) training",
+    company:
+      "https://imgs.search.brave.com/we4J9Nce1CapScBva4Ygw_EXcYv5Jcson02x0CePSjs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly8xMDAw/bG9nb3MubmV0L3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDE2LzEw/L0FtYXpvbi1Mb2dv/LTIwMDAtNTAweDI4/MS5wbmc",
+    student: "Abhishek K(See Post)",
+    video:
+      "https://www.linkedin.com/posts/kumark1_very-happy-to-share-that-after-over-25-years-ugcPost-7442571079937576960-mDzP/",
+    img: "./Photo/25.jpg",
+  },
+
+  user2: {
+    id: 2,
+    p: "Service Based to 51LPA SDE Offer at Amazon",
     h1: "Kumar K Mentoring Student cracks off-campus SDE-offer from Amazon after 8 months of advanced DSA(OA + CP + System Design) training",
     company:
       "https://imgs.search.brave.com/we4J9Nce1CapScBva4Ygw_EXcYv5Jcson02x0CePSjs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly8xMDAw/bG9nb3MubmV0L3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDE2LzEw/L0FtYXpvbi1Mb2dv/LTIwMDAtNTAweDI4/MS5wbmc",
@@ -21,8 +33,8 @@ export const data = {
       "https://www.linkedin.com/posts/kumark1_dsa-coding-activity-7439684488948985856-h3TU?utm_source=share&utm_medium=member_desktop&rcm=ACoAADB1e44BA43UYjFx2BwtGFrtyTJFuENef5c",
     img: "./Photo/Nishant.jpg",
   },
-  user2: {
-    id: 2,
+  user3: {
+    id: 3,
     p: "Tier-3 College to  51LPA SDE Offer at Amazon",
     h1: "Kumar K Mentoring Student cracks off-campus 51LPA SDE-offer from Amazon after 8 months of advanced DSA(OA + CP) training",
     company:
@@ -33,8 +45,8 @@ export const data = {
     img: "./Photo/RohitRana.png",
   },
 
-  user3: {
-    id: 3,
+  user4: {
+    id: 4,
     p: "Service Based   to 40+LPA SDE-2 Offer at Salesforce",
     h1: "Kumar K Mentoring Student cracks off-campus SDE-2 offer from Salesforce after 8 months of advanced DSA(OA Interview + CP ) training",
     company:
@@ -43,8 +55,8 @@ export const data = {
     // video: "https://www.youtube.com/watch?v=7MVwBpWFkwQ",
     img: "./abhilasha.jpg",
   },
-  user4: {
-    id: 4,
+  user5: {
+    id: 5,
     p: "Tier-3 College to 20+LPA SDE Offer at COINDCX",
     h1: "Kumar K Mentoring Student cracks off-campus SDE-offer from COINDCX after 8 months of advanced DSA(OA Interview + CP ) training",
     company:
@@ -54,8 +66,8 @@ export const data = {
     img: "./Photo/Remote.png",
   },
 
-  user5: {
-    id: 5,
+  user6: {
+    id: 6,
     p: "Service Based to 28LPA SDE Offer at Morgan Stanley",
     h1: "From a 1-year gap & unemployment to an off-campus SDE offer at Morgan Stanley after 8 months of advanced DSA (OA + CP + System Design)",
     company:
@@ -66,8 +78,8 @@ export const data = {
     img: "./Photo/Morgan.png",
   },
 
-  user6: {
-    id: 6,
+  user7: {
+    id: 7,
     p: "Tier-3 College to 50LPA SDE Offer at Amazon",
     h1: "Kumar K Mentoring Student cracks off-campus SDE-offer from Amazon after 8 months of advanced DSA(OA + CP) training",
     company: "https://miro.medium.com/max/2000/0*c1o1-n4LhZEJirvq.png",
@@ -75,8 +87,8 @@ export const data = {
     img: "Suk.jpg",
   },
 
-  user7: {
-    id: 7,
+  user8: {
+    id: 8,
     p: "Tier-3 College to 2 Crore CTC International SDE Offer (USA)",
     h1: "Mentoring Student cracks off-campus offer from Nutanix USA after 8 months of advanced DSA(OA + CP) training",
     company: "https://www.logo.wine/a/logo/Nutanix/Nutanix-Logo.wine.svg",
@@ -84,8 +96,8 @@ export const data = {
     img: "yash.jpg",
   },
 
-  user8: {
-    id: 8,
+  user9: {
+    id: 9,
     p: "Kumar K Student Cracks offer from Google!",
     h1: "Mentoring Student cracks offer from Google after 8 months of advanced DSA(OA + CP) training",
     company:
@@ -94,8 +106,8 @@ export const data = {
     img: "Ach.jpg",
   },
 
-  user9: {
-    id: 9,
+  user10: {
+    id: 10,
     p: "SDE Offer Off Campus from Microsoft!",
     h1: "Kumar K Mentoring Student cracks off-campus SDE offer from Microsoft",
     company:
@@ -104,8 +116,8 @@ export const data = {
     img: "riyamicrosoft.jpg",
   },
 
-  user10: {
-    id: 10,
+  user11: {
+    id: 11,
     p: "Tier-3 College to SDE-2 Google!",
     h1: "Mentoring Student cracks off-campus SDE-2 offer from Google!",
     company:
@@ -114,8 +126,8 @@ export const data = {
     img: "akash.jpg",
   },
 
-  user11: {
-    id: 11,
+  user12: {
+    id: 12,
     p: "SDE Offer Off Campus from Google!",
     h1: "Kumar K Mentoring Student cracks off-campus SDE-2 offer from Google",
     company:
@@ -124,8 +136,8 @@ export const data = {
     img: "parass.jpg",
   },
 
-  user12: {
-    id: 12,
+  user13: {
+    id: 13,
     p: "SDE Offer Off Campus from JustPay",
     h1: "Kumar K Mentoring Student cracks SDE offer from JustPay",
     company: "https://th.bing.com/th/id/OIP.ZA_jLCcbxp5ToFFqpWxUQAHaE8",
@@ -133,8 +145,8 @@ export const data = {
     img: "likhitKumar.jpg",
   },
 
-  user13: {
-    id: 13,
+  user14: {
+    id: 14,
     p: "Cracks 80LPA International Remote SDE Role",
     h1: "Mentoring Student cracks Remote Job offer from 10up after 8 months of advanced DSA(OA + CP + System Design) training",
     company:
@@ -143,8 +155,8 @@ export const data = {
     img: "rutu.jpg",
   },
 
-  user14: {
-    id: 14,
+  user15: {
+    id: 15,
     p: "Tier-3 College to SDE offer from PhonePe",
     h1: "Mentoring Student cracks off-campus SDE offer from PhonePe after 8 months of advanced DSA(OA + CP) training",
     company:
@@ -153,8 +165,8 @@ export const data = {
     img: "ist.jpg",
   },
 
-  user15: {
-    id: 15,
+  user16: {
+    id: 16,
     p: "Tier-3 College to Google & Atlassian",
     h1: "Mentoring Student cracks off-campus offers from Google and Atlassian after 8 months of advanced DSA(OA + CP) training",
     company:
@@ -163,8 +175,8 @@ export const data = {
     img: "anusha.jpg",
   },
 
-  user16: {
-    id: 16,
+  user17: {
+    id: 17,
     p: "Service Based to Product Based (Microsoft)",
     h1: "Kumar K Student cracks SDE offer from Microsoft after 8 months of advanced DSA(OA + CP) training",
     company: "https://pngmart.com/files/4/Microsoft-Logo-PNG-Photos.png",
@@ -172,7 +184,7 @@ export const data = {
     img: "Riddhi1.jpg",
   },
 
-  user17: {
+  user18: {
     id: 18,
     p: "Service Based to Product Based (Kotak)",
     h1: "Kumar K Student cracks SDE-2 offer from Kotak OffCampus after 8 months of advanced DSA(OA + CP) training",
