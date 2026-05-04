@@ -1,4 +1,3 @@
-
 import { lazy, Suspense } from "react";
 const Page = lazy(() => import("../Features/page"));
 import { data } from "./data/data";
@@ -23,13 +22,13 @@ function HeroSection() {
     <>
       <section className="mt-[-1rem]">
         <section className="text-gray-600 body-font bg-gradient-to-r to-red-50 from-yellow-100">
-        <div className="overflow-hidden whitespace-nowrap py-6">
-  <div className="animate-marquee inline-block text-red-600 text-3xl font-bold">
-    Looking for a High-Paying Job/Internship? With 1-1 mentoring,
-    structured training, and referral support, we help you land your
-    dream offer 🚀
-  </div>
-</div>
+          <div className="overflow-hidden whitespace-nowrap py-6">
+            <div className="animate-marquee inline-block text-red-600 text-3xl font-bold">
+              Looking for a High-Paying Job/Internship? With 1-1 mentoring,
+              structured training, and referral support, we help you land your
+              dream offer 🚀
+            </div>
+          </div>
           <div className="container mx-auto px-5 py-28 md:flex md:flex-row md:justify-center">
             <div className="md:w-1/2 lg:pr-24 md:pr-15 mb-16 md:mb-0  ml-5 ">
               <span className="text-xl text-black font-sans font-bold edu-revo">
@@ -58,11 +57,15 @@ function HeroSection() {
                         className="text-blue-800"
                       >
                         Leetcode (Top 1% in world),
-                        
                       </a>{" "}
-                       <a href="https://www.linkedin.com/posts/kumark1_codeforces-dsa-rating-activity-7389162839816572928-9TVp?utm_source=share&utm_medium=member_desktop&rcm=ACoAADB1e44BA43UYjFx2BwtGFrtyTJFuENef5c" className="text-blue-800"> Expert Rated on  Codeforces</a>
+                      <a
+                        href="https://www.linkedin.com/posts/kumark1_codeforces-dsa-rating-activity-7389162839816572928-9TVp?utm_source=share&utm_medium=member_desktop&rcm=ACoAADB1e44BA43UYjFx2BwtGFrtyTJFuENef5c"
+                        className="text-blue-800"
+                      >
+                        {" "}
+                        Expert Rated on Codeforces
+                      </a>
                     </span>
-                    
                   </div>
                 </li>
                 <li className="mb-4  md:items-start leading-normal  text-md  text-gray-900 font-sans font-bold">
@@ -92,12 +95,18 @@ function HeroSection() {
                     </span>
                   </div>
                 </li>
-                 <li className="mb-4  md:items-start leading-normal  text-md  text-gray-900 font-sans font-bold">
+                <li className="mb-4  md:items-start leading-normal  text-md  text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
                     <span className="text-red-500 text-2xl">
                       {" "}
-                      Kumar K secures <a href="https://www.linkedin.com/feed/update/urn:li:activity:7384452805387784192/"><span  className="text-blue-500">All India Rank 7  (World Rank 83)</span></a> in Facebook(Meta) HackerCup 2025
+                      Kumar K secures{" "}
+                      <a href="https://www.linkedin.com/feed/update/urn:li:activity:7384452805387784192/">
+                        <span className="text-blue-500">
+                          All India Rank 7 (World Rank 83)
+                        </span>
+                      </a>{" "}
+                      in Facebook(Meta) HackerCup 2025
                     </span>
                   </div>
                 </li>
@@ -119,15 +128,40 @@ function HeroSection() {
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                    <span> <span className="text-red-500"><a href="https://www.linkedin.com/posts/activity-7429195650988261377-P6vJ?utm_source=share&utm_medium=member_desktop&rcm=ACoAADB1e44BA43UYjFx2BwtGFrtyTJFuENef5c">1-1 Personalized</a></span>  <a  className="text-blue-500"href="https://www.youtube.com/watch?v=LMNoxPgQBP8">Mentoring </a> &  {" "}
-                    <a  className="text-blue-500" href="https://youtu.be/87C9bkJSkPI?si=ELsDbuVis06sonLY">Consulting</a> + Daily Live Training by Kumar K Sir (SDE @ Amazon)</span>
+                    <span>
+                      {" "}
+                      <span className="text-red-500">
+                        <a href="https://www.linkedin.com/posts/activity-7429195650988261377-P6vJ?utm_source=share&utm_medium=member_desktop&rcm=ACoAADB1e44BA43UYjFx2BwtGFrtyTJFuENef5c">
+                          1-1 Personalized
+                        </a>
+                      </span>{" "}
+                      <a
+                        className="text-blue-500"
+                        href="https://www.youtube.com/watch?v=LMNoxPgQBP8"
+                      >
+                        Mentoring{" "}
+                      </a>{" "}
+                      &{" "}
+                      <a
+                        className="text-blue-500"
+                        href="https://youtu.be/87C9bkJSkPI?si=ELsDbuVis06sonLY"
+                      >
+                        Consulting
+                      </a>{" "}
+                      + Daily Live Training by Kumar K Sir (SDE @ Amazon)
+                    </span>
                   </div>
                 </li>
 
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                    <span> With hours of personalized 1-1 mentoring, Kumar K Sir works directly on your individual challenges — helping many students land high-paying tech offers.</span>
+                    <span>
+                      {" "}
+                      With hours of personalized 1-1 mentoring, Kumar K Sir
+                      works directly on your individual challenges — helping
+                      many students land high-paying tech offers.
+                    </span>
                   </div>
                 </li>
                 {/* <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
@@ -143,74 +177,120 @@ function HeroSection() {
                   </div>
                 </li>
 
-                <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
-                  <div className="flex items-start">
-                    <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                    Review of <a className="text-blue-500 px-1" href="https://youtu.be/wuRmNNpYGMg?si=bHIe-eh9zLZ_jAqE">Live DSA Classes </a> by Kumar K Sir - <a className="text-blue-500 px-2" href="https://www.linkedin.com/posts/komal-maurya-660ab3293_dsa-treedp-rerooting-ugcPost-7439965039094124544-oIES
-">Review 1</a> {" "} | {" "} <a  className="text-blue-500 ml-3" href="https://www.linkedin.com/posts/mradul-singh-tawar-44ab90250_dynamicprogramming-dp-algorithms-ugcPost-7447584731594178562-lHes?utm_source=share&utm_medium=member_desktop&rcm=ACoAADB1e44BA43UYjFx2BwtGFrtyTJFuENef5c">Review 2</a>
-                  </div>
-                </li>
-
-
-                <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
-                  <div className="flex items-start">
-                    <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                 Comprehensive Coverage of All DSA Patterns + Topics + New Tricks as per recent trend of 2026 Online Assessments and Technical Interviews of top product based companies.
-                                      
-                
-                  </div>
-                </li>
-
-
-                    <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
-                  <div className="flex items-start">
-                    <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-
-                   <p>System Design - <a className="text-blue-500 px-1" href="https://youtu.be/dtRsscVAEyo?si=cZkzDogc_cTmy5-Y"> Example1 </a> </p>
-                 <a className="text-blue-500 px-1" href="https://youtu.be/fCE0O16NazE?si=wYQX83JKq-vSgZCf"> Example2 </a> {"  "}
-                                     
-                
-                  </div>
-                </li>
-
-
-<li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
-                  <div className="flex items-start">
-                    <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-
-                   <p>Low Level  Design - <a className="text-blue-500 px-1" href="https://youtu.be/hPD9x_Ps-MU?si=3_PwKhFB5h58g923"> Example </a> </p>
-               
-                
-                  </div>
-                </li>
-
-                
-
-
-
-
+                <li className="mb-6 leading-normal text-md text-gray-900 font-sans font-bold">
+  <div className="flex items-start">
+    <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
+    <span>
+      Review of{" "}
+      <a 
+        className="text-blue-500 hover:underline"
+        href="https://youtu.be/wuRmNNpYGMg?si=bHIe-eh9zLZ_jAqE"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Live DSA Classes
+      </a>{" "}
+      by Kumar K Sir -{" "}
+      <a 
+        className="text-blue-500 hover:underline"
+        href="https://www.linkedin.com/posts/komal-maurya-660ab3293_dsa-treedp-rerooting-ugcPost-7439965039094124544-oIES"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Review 1
+      </a>{" "}
+      |{" "}
+      <a 
+        className="text-blue-500 hover:underline"
+        href="https://www.linkedin.com/posts/mradul-singh-tawar-44ab90250_dynamicprogramming-dp-algorithms-ugcPost-7447584731594178562-lHes?utm_source=share&utm_medium=member_desktop&rcm=ACoAADB1e44BA43UYjFx2BwtGFrtyTJFuENef5c"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Review 2
+      </a>
+    </span>
+  </div>
+</li>
 
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-             Each day a student Cracks  <a className='text-blue-500' href="https://www.linkedin.com/feed/update/urn:li:activity:7437168456405401600/">{" "} <span className="px-2">20+ LPA SDE offer</span> </a> in our program!
-                                      
-                
+                    Comprehensive Coverage of All DSA Patterns + Topics + New
+                    Tricks as per recent trend of 2026 Online Assessments and
+                    Technical Interviews of top product based companies.
+                  </div>
+                </li>
+
+                <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
+                  <div className="flex items-start">
+                    <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
+                    <p>
+                      System Design -{" "}
+                      <a
+                        className="text-blue-500 px-1"
+                        href="https://youtu.be/dtRsscVAEyo?si=cZkzDogc_cTmy5-Y"
+                      >
+                        {" "}
+                        Example1{" "}
+                      </a>{" "}
+                    </p>
+                    <a
+                      className="text-blue-500 px-1"
+                      href="https://youtu.be/fCE0O16NazE?si=wYQX83JKq-vSgZCf"
+                    >
+                      {" "}
+                      Example2{" "}
+                    </a>{" "}
+                    {"  "}
+                  </div>
+                </li>
+
+                <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
+                  <div className="flex items-start">
+                    <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
+
+                    <p>
+                      Low Level Design -{" "}
+                      <a
+                        className="text-blue-500 px-1"
+                        href="https://youtu.be/hPD9x_Ps-MU?si=3_PwKhFB5h58g923"
+                      >
+                        {" "}
+                        Example{" "}
+                      </a>{" "}
+                    </p>
+                  </div>
+                </li>
+
+                <li className="mb-6 leading-normal text-md text-gray-900 font-sans font-bold">
+                  <div className="flex items-start">
+                    <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
+                    <span>
+                      Each day a student cracks{" "}
+                      <a
+                        className="text-blue-500 inline hover:underline"
+                        href="https://www.linkedin.com/feed/update/urn:li:activity:7437168456405401600/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {" "}
+                        20+ LPA SDE offer
+                      </a>{" "}
+                      in our program!
+                    </span>
                   </div>
                 </li>
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                     Special Discount offer valid till May 4 -{"    "}
-                                      
+                    Special Discount offer valid till May 4 -{"    "}
                     <span className="text-r ed-500 text-2xl ml-2">₹3280 </span>
                   </div>
                 </li>
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                    Price from 5th May  - {"    "}
-          
+                    Price from 5th May - {"    "}
                     <span className="text-2xl ml-4 text-red-700">₹10000</span>
                     {"    "} {"    "}
                   </div>
@@ -237,7 +317,9 @@ function HeroSection() {
                     </span>
                   </button>
                 </a>
-                 <Link to="/achiver"> <button
+                <Link to="/achiver">
+                  {" "}
+                  <button
                     role="button"
                     className="border-2 rounded-lg border-orange-500 relative h-12 w-48 overflow-hidden bg-white px-3 text-red-500 shadow-2xl transition-all 
                  before:absolute before:bottom-0 before:left-0 before:top-0 before:z-0 before:h-full before:w-0 
@@ -248,7 +330,7 @@ function HeroSection() {
                       Recent 500 selections (20+LPA)
                     </span>
                   </button>
-                  </Link>
+                </Link>
 
                 {/* Another Button */}
                 <a
@@ -311,10 +393,6 @@ function HeroSection() {
                   </button>
                 </a>
 
-
-
-                
-               
                 {/* Drive Button */}
                 <a
                   aria-label="course"
@@ -344,14 +422,14 @@ function HeroSection() {
                 src="./Photo/Banner.png"
               />
               <YouTubeEmbed />
-              <YouTubeEmbed1/>
+              <YouTubeEmbed1 />
             </div>
           </div>
         </section>
       </section>
 
       <Suspense fallback={<></>}>
-      <CourseComparison/>
+        <CourseComparison />
         <RecPage1 />
         {/* <OnetoOneMentoring/> */}
         <RecPage />
