@@ -303,6 +303,20 @@ const testimonialData = [
     isImage: true,
       image: "./testimonials/33.jpeg" 
   },
+
+
+    {
+      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "./testimonials/57.jpeg" 
+  },
+   {
+      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "./testimonials/58.jpeg" 
+  },
 ];
 
 export default Testimonials;
