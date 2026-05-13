@@ -40,6 +40,13 @@ function HeroSection() {
                 {data.subh1} {data.subh2}
               </h1>
               <ol className="mt-3 ">
+
+                 <li className="mb-4 leading-normal text-md text-gray-900 font-sans font-bold">
+                  <div className="flex items-start">
+                    <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
+                    <span>Kumar K Complete DSA Course + Job Referral Support Cohort</span>
+                  </div>
+                </li>
                 <li className="mb-4 leading-normal text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
