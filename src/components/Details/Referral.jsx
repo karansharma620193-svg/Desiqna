@@ -1,23 +1,26 @@
 import React, { useState } from "react";
 
-const referralImages = [
+const referralVideos = [
   {
     id: 1,
     src: "https://res.cloudinary.com/de4ks8mkh/image/upload/v1758658445/google_c7ulyn.jpg",
+    type: "image",
     title: "Google Referral",
     description:
       "Our extensive referral network spanning across leading tech companies",
   },
   {
     id: 2,
-    src: "https://res.cloudinary.com/de4ks8mkh/image/upload/v1758658017/google2_vyfdi1.jpg",
-    title: "Qualcomm 28LPA Job Referral",
+    videoId: "bvShzG1T0Rs",
+    type: "shorts",
+    title: "Qualcomm Referral",
     description:
       "Our extensive referral network spanning across leading tech companies",
   },
   {
     id: 3,
-    src: "https://res.cloudinary.com/de4ks8mkh/image/upload/v1758658089/micr_rckq2p.jpg",
+    videoId: "m_NnIn1bxwA",
+    type: "shorts",
     title: "Microsoft International Job Referral",
     description:
       "Our extensive referral network spanning across leading tech companies",
@@ -69,12 +72,53 @@ const topCompanies = [
   "and Many More",
 ];
 
+function VideoEmbed({ item }) {
+  if (item.type === "image") {
+    return (
+      <div className="relative overflow-hidden rounded-2xl shadow-xl">
+        <img
+          src={item.src}
+          alt={item.title}
+          className="w-full h-64 lg:h-80 object-cover transition-transform duration-500 hover:scale-105"
+        />
+        <div className="absolute bottom-0 left-0 right-0 bg-black/60 text-white p-4 rounded-b-2xl">
+          <h4 className="text-lg font-bold">{item.title}</h4>
+          <p className="text-sm">{item.description}</p>
+        </div>
+      </div>
+    );
+  }
+
+  // YouTube Shorts use a portrait aspect ratio (9:16), regular videos use 16:9
+  const isShorts = item.type === "shorts";
+  const embedUrl = isShorts
+    ? `https://www.youtube.com/embed/${item.videoId}?rel=0&modestbranding=1`
+    : `https://www.youtube.com/embed/${item.videoId}?rel=0&modestbranding=1`;
+
+  return (
+    <div className="relative overflow-hidden rounded-2xl shadow-xl">
+      <div
+        className="relative w-full"
+        style={{ paddingBottom: isShorts ? "177.78%" : "56.25%" }}
+      >
+        <iframe
+          src={embedUrl}
+          title={item.title}
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowFullScreen
+          className="absolute top-0 left-0 w-full h-full rounded-t-2xl"
+          style={{ border: "none" }}
+        />
+      </div>
+      <div className="bg-black/80 text-white p-4 rounded-b-2xl">
+        <h4 className="text-lg font-bold">{item.title}</h4>
+        <p className="text-sm text-gray-300">{item.description}</p>
+      </div>
+    </div>
+  );
+}
+
 export default function ReferralSupport() {
-  const [selectedImage, setSelectedImage] = useState(null);
-
-  const openImageModal = (image) => setSelectedImage(image);
-  const closeImageModal = () => setSelectedImage(null);
-
   return (
     <section className="py-20 bg-gradient-to-br from-gray-50 via-white to-blue-50 relative overflow-hidden">
       {/* Background Pattern */}
@@ -104,27 +148,11 @@ export default function ReferralSupport() {
 
         {/* Main Content */}
         <div className="grid lg:grid-cols-2 gap-12">
-          {/* Left Column: Images & Actions */}
+          {/* Left Column: Videos & Images */}
           <div className="space-y-6">
-            {/* Referral Images */}
-            {referralImages.map((image) => (
-              <div
-                key={image.id}
-                className="relative overflow-hidden rounded-2xl shadow-xl"
-              >
-                <img
-                  src={image.src}
-                  alt={image.title}
-                  className="w-full h-64 lg:h-80 object-cover transition-transform duration-500 hover:scale-105"
-                />
-                <div className="absolute bottom-0 left-0 right-0 bg-black/60 text-white p-4 rounded-b-2xl">
-                  <h4 className="text-lg font-bold">{image.title}</h4>
-                  <p className="text-sm">{image.description}</p>
-                </div>
-              </div>
+            {referralVideos.map((item) => (
+              <VideoEmbed key={item.id} item={item} />
             ))}
-
-            {/* Action Buttons */}
           </div>
 
           {/* Right Column: Stats & Companies */}
@@ -191,31 +219,6 @@ export default function ReferralSupport() {
           </div>
         </div>
       </div>
-
-      {/* Image Modal */}
-      {selectedImage && (
-        <div className="fixed inset-0 bg-black/80 backdrop-blur-sm flex items-center justify-center z-50 p-4">
-          <div className="relative max-w-6xl max-h-[90vh] bg-white rounded-2xl shadow-2xl overflow-hidden">
-            <button
-              onClick={closeImageModal}
-              className="absolute top-4 right-4 z-10 bg-black/50 text-white rounded-full p-2 hover:bg-black/70 transition-colors"
-            >
-              ✕
-            </button>
-            <img
-              src={selectedImage.src}
-              alt={selectedImage.title}
-              className="w-full h-auto max-h-[80vh] object-contain"
-            />
-            <div className="p-6 bg-gray-50">
-              <h3 className="text-xl font-bold text-gray-800 mb-2">
-                {selectedImage.title}
-              </h3>
-              <p className="text-gray-600">{selectedImage.description}</p>
-            </div>
-          </div>
-        </div>
-      )}
     </section>
   );
 }

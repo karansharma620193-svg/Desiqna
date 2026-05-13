@@ -10,9 +10,19 @@ export const data = {
       "https://www.linkedin.com/feed/update/urn:li:activity:7453446085039091713/",
     img: "./microsoft2.jpg",
   },
-
   user1: {
     id: 1,
+    p: "Tier-3 College to Google + Amazon Internship",
+    h1: "Kumar K Mentoring Student cracked SDE- Internship Offer from Google and Amazon after 8 months of advanced DSA(OA + CP + System Design) training.",
+    company:
+      "https://imgs.search.brave.com/zfPLP_W_N3m2PT5ktOLyW1WZgBmSGfzAAiL8VeA4SuY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wMTMv/NzYwLzk1MC9zbWFs/bC9jb2xvdXJmdWwt/Z29vZ2xlLXRleHQt/bG9nby1vbi1kYXJr/LWJhY2tncm91bmQt/ZnJlZS12ZWN0b3Iu/anBn",
+    student: "Watch Video",
+    video: "https://youtu.be/o6_83S6GGMM?si=CPO5x2b2N5Nj_tVc",
+    img: "./Photo/google2.png",
+  },
+
+  user2: {
+    id: 2,
     p: "3rd year college student Cracks  SDE- Internship Offer from PhonePe",
     h1: "Kumar K Mentoring Student cracked Off-Campus SDE- Internship Offer from PhonePe after 8 months of advanced DSA(OA + CP + System Design) training.",
     company:
@@ -22,8 +32,8 @@ export const data = {
       "https://www.linkedin.com/feed/update/urn:li:activity:7419407077787303937/",
     img: "./phonepay.jpg",
   },
-  user2: {
-    id: 2,
+  user3: {
+    id: 3,
     p: "3rd year college student Cracks OffCampus SDE- Internship Offer from Microsoft",
     h1: "Kumar K Mentoring Student cracked Off-Campus SDE- Internship Offer from Microsoft after 8 months of advanced DSA(OA + CP + System Design) training.",
     company:
@@ -33,8 +43,8 @@ export const data = {
       "https://www.linkedin.com/feed/update/urn:li:activity:7449850640685785089/",
     img: "./image.png",
   },
-  user3: {
-    id: 3,
+  user4: {
+    id: 4,
     p: "Tier-4 College to OffCampus SDE- Internship Offer from Google",
     h1: "Kumar K Mentoring Student cracked Off-Campus SDE- Internship Offer from Google after 8 months of advanced DSA(OA + CP + System Design) training.",
     company: "https://www.vectorlogo.zone/logos/google/google-tile.svg",
@@ -43,8 +53,8 @@ export const data = {
     img: "./Photo/4.png",
   },
 
-  user4: {
-    id: 4,
+  user5: {
+    id: 5,
     p: "Coding Beginner to OffCampus SDE- Internship Offer from Ripling",
     h1: "Kumar K Mentoring Student cracked Off-Campus SDE- Internship Offer from Ripling after 8 months of advanced DSA(OA + CP + System Design) training.",
     company:
@@ -55,8 +65,8 @@ export const data = {
     img: "./Photo/Rippling.png",
   },
 
-  user5: {
-    id: 5,
+  user6: {
+    id: 6,
     p: "Student cracks 51 Lakhs/Year SDE-offer from Microsoft.",
     h1: "Kumar K Mentoring Student cracked Off-Campus Full-Time SDE Offer from Microsoft after 8 months of advanced DSA(OA + CP + System Design) training.",
     company:
@@ -64,17 +74,6 @@ export const data = {
     student: "Watch Video",
     video: "https://www.youtube.com/embed/n8xrsch5Ims",
     img: "./Photo/Microsoft.png",
-  },
-
-  user6: {
-    id: 6,
-    p: "Tier-3 College to Google + Amazon Internship",
-    h1: "Kumar K Mentoring Student cracked SDE- Internship Offer from Google and Amazon after 8 months of advanced DSA(OA + CP + System Design) training.",
-    company:
-      "https://imgs.search.brave.com/zfPLP_W_N3m2PT5ktOLyW1WZgBmSGfzAAiL8VeA4SuY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wMTMv/NzYwLzk1MC9zbWFs/bC9jb2xvdXJmdWwt/Z29vZ2xlLXRleHQt/bG9nby1vbi1kYXJr/LWJhY2tncm91bmQt/ZnJlZS12ZWN0b3Iu/anBn",
-    student: "Watch Video",
-    video: "https://www.youtube.com/shorts/imTzPWC9CPo",
-    img: "./Photo/google2.png",
   },
 
   user7: {
