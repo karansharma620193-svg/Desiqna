@@ -3,7 +3,7 @@ import React, { useState } from "react";
 const referralVideos = [
   {
     id: 1,
-    src: "https://res.cloudinary.com/de4ks8mkh/image/upload/v1758658445/google_c7ulyn.jpg",
+    src: "/google.jpg",
     type: "image",
     title: "Google Referral",
     description:
@@ -79,7 +79,7 @@ function VideoEmbed({ item }) {
         <img
           src={item.src}
           alt={item.title}
-          className="w-full h-64 lg:h-80 object-cover transition-transform duration-500 hover:scale-105"
+          className="w-full h-auto object-contain transition-transform duration-500 hover:scale-105"
         />
         <div className="absolute bottom-0 left-0 right-0 bg-black/60 text-white p-4 rounded-b-2xl">
           <h4 className="text-lg font-bold">{item.title}</h4>
