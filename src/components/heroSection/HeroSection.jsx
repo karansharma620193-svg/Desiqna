@@ -12,6 +12,7 @@ import ImageCarousel from "../Referral/Refer";
 import YouTubeEmbed from "../Youtube";
 import CourseComparison from "../Comparison/Compare";
 import YouTubeEmbed1 from "../Youtube1";
+import YouTubeEmbed2 from "../Youtube2";
 
 const Lower = lazy(() => import("../Lower/Page"));
 const CPPage = lazy(() => import("../Features copy/page"));
@@ -308,14 +309,14 @@ function HeroSection() {
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                    Special Discount offer valid till May 15 - {"    "}
+                    Special Discount offer valid till May 16 - {"    "}
                     <span className="text-r ed-500 text-2xl ml-2">₹3280 </span>
                   </div>
                 </li>
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                    Price from 16th May - {"    "}
+                    Price from 17th May - {"    "}
                     <span className="text-2xl ml-4 text-red-700">₹10000</span>
                     {"    "} {"    "}
                   </div>
@@ -440,7 +441,7 @@ function HeroSection() {
               </div>
             </div>
 
-            <div className="md:w-1/2 mt-[-2rem] w-full lg:max-w-lg">
+            <div className="md:w-1/2 mt-[-2rem] w-full lg:max-w-lg ml-1">
               <img
                 className="object-cover object-center rounded-md shadow-lg transition-transform duration-500 transform hover:scale-105"
                 alt="hero"
@@ -448,6 +449,7 @@ function HeroSection() {
               />
               <YouTubeEmbed />
               <YouTubeEmbed1 />
+              <YouTubeEmbed2/>
             </div>
           </div>
         </section>
