@@ -269,6 +269,24 @@ function HeroSection() {
                   </div>
                 </li>
 
+
+                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
+                  <div className="flex items-start">
+                    <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
+
+                    <p>
+                      Competitive Programming -{" "}
+                      <a
+                        className="text-blue-500 px-1"
+                        href="http://youtube.com/watch?v=qluJsoVZ9ZM&lc=UgwZ7SA0Ex2u9aqUz4t4AaABAg"
+                      >
+                        {" "}
+                        Example{" "}
+                      </a>{" "}
+                    </p>
+                  </div>
+                </li>
+
                 <li className="mb-6 leading-normal text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
@@ -290,7 +308,7 @@ function HeroSection() {
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                    Special Discount offer valid till May 15-{"    "}
+                    Special Discount offer valid till May 15 - {"    "}
                     <span className="text-r ed-500 text-2xl ml-2">₹3280 </span>
                   </div>
                 </li>
