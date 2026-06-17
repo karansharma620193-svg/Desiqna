@@ -219,6 +219,13 @@ function HeroSection() {
     </span>
   </div>
 </li>
+<li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
+                  <div className="flex items-start">
+                    <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
+                    Special Support :- If you are a college student and have your internships/placements season in upcoming 1/2/3 months then you will be given the guidance , 1-1 Mentoring(along with Mock Interviews) + Support & Daily Live Training + Personalized Plan as per your personal situation(Company-wise OA + Interview Prep Available) 
+
+                  </div>
+                </li>
 
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
