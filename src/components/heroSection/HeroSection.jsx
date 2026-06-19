@@ -222,8 +222,7 @@ function HeroSection() {
 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                    Special Support :- If you are a college student and have your internships/placements season in upcoming 1/2/3 months then you will be given the guidance , 1-1 Mentoring(along with Mock Interviews) + Support & Daily Live Training + Personalized Plan as per your personal situation(Company-wise OA + Interview Prep Available) 
-
+                    
                   </div>
                 </li>
 
@@ -316,14 +315,14 @@ function HeroSection() {
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                    Special Discount offer valid till June  18 - {"    "}
+                    Special t offer valid till June  20 - {"    "}
                     <span className="text-r ed-500 text-2xl ml-2">₹3300 </span>
                   </div>
                 </li>
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                    Price from June 19 - {"    "}
+                    Price from June 21 - {"    "}
                     <span className="text-2xl ml-4 text-red-700">₹10000</span>
                     {"    "} {"    "}
                   </div>
