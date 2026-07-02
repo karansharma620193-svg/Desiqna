@@ -323,13 +323,13 @@ const testimonialData = [
       name: "Dp Student",
     profile: "#",
     isImage: true,
-      image: "./testimonials/60.jpeg" 
+      image: "./testimonials/60.jpg" 
   },
   {
       name: "Dp Student",
     profile: "#",
     isImage: true,
-      image: "./testimonials/61.jpeg" 
+      image: "./testimonials/61.jpg" 
   },
 ];
 
