@@ -56,11 +56,19 @@ const Testimonials = () => {
   );
 };
 
+const initials = (name) =>
+  name
+    .split(" ")
+    .map((w) => w[0])
+    .join("")
+    .slice(0, 2)
+    .toUpperCase();
+
 const SliderCard = ({ name, content, profile, image, isImage }) => {
   // If it's an image testimonial, render the image
   if (isImage) {
     return (
-      <div className="flex-shrink-0 w-80 bg-white rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 border border-gray-200 overflow-hidden h-auto">
+      <div className="flex-shrink-0 w-80 h-auto rounded-2xl overflow-hidden ring-1 ring-black/5 shadow-[0_10px_30px_-10px_rgba(0,0,0,0.3)] hover:shadow-[0_20px_40px_-10px_rgba(0,0,0,0.4)] hover:-translate-y-1.5 hover:rotate-[0.5deg] transition-all duration-300 bg-white">
         <img 
           src={image} 
           alt={`Testimonial from ${name}`}
@@ -72,21 +80,37 @@ const SliderCard = ({ name, content, profile, image, isImage }) => {
 
   // Otherwise, render the text testimonial
   return (
-    <div className="flex-shrink-0 w-80 bg-white rounded-xl shadow-lg hover:shadow-2xl transition-shadow duration-300 border border-gray-200 p-6 text-gray-800 h-64 flex flex-col">
-      <div className="flex justify-center items-center mb-4">
-        <h6 className="font-bold text-sm uppercase text-black">{name}</h6>
-        {profile !== "#" && (
-          <a href={profile} target="_blank" rel="noopener noreferrer">
-            <FaLinkedin className="text-blue-600 ml-3 hover:text-blue-700 text-xl" />
-          </a>
-        )}
-      </div>
+    <div className="group relative flex-shrink-0 w-80 h-64 flex flex-col rounded-2xl bg-white ring-1 ring-gray-900/5 shadow-[0_10px_30px_-10px_rgba(0,0,0,0.18)] hover:shadow-[0_24px_48px_-12px_rgba(217,119,6,0.4)] hover:-translate-y-1.5 transition-all duration-300 ease-out overflow-hidden">
 
-      <p className="text-sm text-center leading-relaxed flex-grow overflow-y-auto">
-        <span className="text-3xl font-bold text-orange-500 mr-1">"</span>
-        {content}
-        <span className="text-3xl font-bold text-orange-500 ml-1">"</span>
-      </p>
+      {/* Watermark quote mark */}
+      <span className="pointer-events-none select-none absolute -top-6 -right-2 text-[9rem] font-serif font-black text-orange-500/[0.06] leading-none">
+        &rdquo;
+      </span>
+
+      {/* Left accent rail */}
+      <div className="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-orange-400 via-red-400 to-orange-500" />
+
+      <div className="relative flex flex-col h-full p-6 pl-7">
+        <div className="flex items-center gap-3 mb-4">
+          <div className="flex items-center justify-center w-9 h-9 rounded-full bg-gradient-to-br from-orange-400 to-red-500 text-white text-xs font-bold shrink-0 shadow-sm">
+            {initials(name)}
+          </div>
+          <div className="flex items-center gap-1.5 min-w-0">
+            <h6 className="font-semibold text-sm text-gray-900 truncate">{name}</h6>
+            {profile !== "#" && (
+              <a href={profile} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-blue-600 transition-colors shrink-0">
+                <FaLinkedin className="text-base" />
+              </a>
+            )}
+          </div>
+        </div>
+
+        <p className="text-[0.9rem] font-serif italic text-gray-700 leading-relaxed flex-grow overflow-y-auto pr-1">
+          {content}
+        </p>
+
+        <div className="w-8 h-0.5 bg-orange-300 rounded-full mt-3 group-hover:w-16 transition-all duration-300" />
+      </div>
     </div>
   );
 };
