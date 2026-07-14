@@ -36,7 +36,7 @@ const programs = [
     name: "8-Month Complete Journey",
     duration: "8 Months",
     originalPrice: "₹10,500",
-    currentPrice: "₹3,280",
+    currentPrice: "₹3,300",
     discount: "68% OFF",
     isPopular: true,
     color: "from-green-500 to-emerald-500",
@@ -56,7 +56,7 @@ const programs = [
     id: 2,
     name: "4-Month Fast Track",
     duration: "4 Months",
-    currentPrice: "₹3,000",
+    currentPrice: "₹3,100",
     color: "from-blue-500 to-cyan-500",
      features: [
       "Daily live classes By Kumar K sir (SDE @ Amazon)",
