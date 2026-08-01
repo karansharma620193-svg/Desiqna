@@ -26,6 +26,7 @@ function Page() {
           h1={selectedUser.h1}
           details={selectedUser.details}
           student={selectedUser.student}
+          link={selectedUser.link}
           company={selectedUser.company}
           img={selectedUser.img}
         />

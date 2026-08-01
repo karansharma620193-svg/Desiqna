@@ -1,4 +1,6 @@
-function Feature({ p, h1, company, student, img }) {
+import { Link } from "react-router-dom";
+
+function Feature({ p, h1, company, student,  img ,link}) {
   return (
     <>
       <div >
@@ -21,7 +23,7 @@ function Feature({ p, h1, company, student, img }) {
                   {student}
                 </span>
                 <span className="text-xl text-white dark: bg-blue-800 rounded-md p-3 font-bold flex items-center justify-center">
-                  {company}
+                 <Link to ={link}>{company}</Link> 
                 </span>
               </div>
             </div>
