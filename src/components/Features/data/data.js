@@ -32,7 +32,6 @@ export const data = {
     h1: "Student cracks Off Campus SDE Offers from Salesforces  after 8 months of FAANG level DSA(OA + Interview+ SystemDesign) Training with us!",
     student: "Hasan Usmani",
     company: "SalesForce",
-
     img: "Haan.jpg",
   },
 

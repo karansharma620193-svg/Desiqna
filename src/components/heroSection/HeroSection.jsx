@@ -289,6 +289,24 @@ function HeroSection() {
                   </div>
                 </li>
 
+
+                <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
+                  <div className="flex items-start">
+                    <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
+
+                    <p>
+                      Mock Interview -{" "}
+                      <a
+                        className="text-blue-500 px-1"
+                        href="https://www.youtube.com/embed/o4I5YTBoR8o?si=vh34eaHei-75_HcF"
+                      >
+                        {" "}
+                        Example{" "}
+                      </a>{" "}
+                    </p>
+                  </div>
+                </li>
+
                 <li className="mb-6 leading-normal text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
