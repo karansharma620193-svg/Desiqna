@@ -298,7 +298,7 @@ function HeroSection() {
                       Mock Interview -{" "}
                       <a
                         className="text-blue-500 px-1"
-                        href="https://www.youtube.com/embed/o4I5YTBoR8o?si=vh34eaHei-75_HcF"
+                        href="https://www.youtube.com/watch?v=o4I5YTBoR8o"
                       >
                         {" "}
                         Example{" "}
