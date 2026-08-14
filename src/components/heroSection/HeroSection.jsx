@@ -41,11 +41,12 @@ function HeroSection() {
                 {data.subh1} {data.subh2}
               </h1>
               <ol className="mt-3 ">
-
-                 <li className="mb-4 leading-normal text-md text-gray-900 font-sans font-bold">
+                <li className="mb-4 leading-normal text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                    <span>Kumar K Complete DSA Course + Job Referral Support Cohort</span>
+                    <span>
+                      Kumar K Complete DSA Course + Job Referral Support Cohort
+                    </span>
                   </div>
                 </li>
                 <li className="mb-4 leading-normal text-md text-gray-900 font-sans font-bold">
@@ -186,40 +187,39 @@ function HeroSection() {
                 </li>
 
                 <li className="mb-6 leading-normal text-md text-gray-900 font-sans font-bold">
-  <div className="flex items-start">
-    <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-    <span>
-      Review of{" "}
-      <a 
-        className="text-blue-500 hover:underline"
-        href="https://youtu.be/wuRmNNpYGMg?si=bHIe-eh9zLZ_jAqE"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Live DSA Classes
-      </a>{" "}
-      by Kumar K Sir -{" "}
-      <a 
-        className="text-blue-500 hover:underline"
-        href="https://www.linkedin.com/posts/komal-maurya-660ab3293_dsa-treedp-rerooting-ugcPost-7439965039094124544-oIES"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Review 1
-      </a>{" "}
-      |{" "}
-      <a 
-        className="text-blue-500 hover:underline"
-        href="https://www.linkedin.com/posts/mradul-singh-tawar-44ab90250_dynamicprogramming-dp-algorithms-ugcPost-7447584731594178562-lHes?utm_source=share&utm_medium=member_desktop&rcm=ACoAADB1e44BA43UYjFx2BwtGFrtyTJFuENef5c"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Review 2
-      </a>
-    </span>
-  </div>
-</li>
-
+                  <div className="flex items-start">
+                    <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
+                    <span>
+                      Review of{" "}
+                      <a
+                        className="text-blue-500 hover:underline"
+                        href="https://youtu.be/wuRmNNpYGMg?si=bHIe-eh9zLZ_jAqE"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Live DSA Classes
+                      </a>{" "}
+                      by Kumar K Sir -{" "}
+                      <a
+                        className="text-blue-500 hover:underline"
+                        href="https://www.linkedin.com/posts/komal-maurya-660ab3293_dsa-treedp-rerooting-ugcPost-7439965039094124544-oIES"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Review 1
+                      </a>{" "}
+                      |{" "}
+                      <a
+                        className="text-blue-500 hover:underline"
+                        href="https://www.linkedin.com/posts/mradul-singh-tawar-44ab90250_dynamicprogramming-dp-algorithms-ugcPost-7447584731594178562-lHes?utm_source=share&utm_medium=member_desktop&rcm=ACoAADB1e44BA43UYjFx2BwtGFrtyTJFuENef5c"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Review 2
+                      </a>
+                    </span>
+                  </div>
+                </li>
 
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
@@ -271,8 +271,7 @@ function HeroSection() {
                   </div>
                 </li>
 
-
-                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
+                <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
 
@@ -288,7 +287,6 @@ function HeroSection() {
                     </p>
                   </div>
                 </li>
-
 
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
@@ -328,14 +326,14 @@ function HeroSection() {
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                    Special offer valid till August 10 - {"    "}
+                    Special Independence Day Offer valid till August 15 - {"    "}
                     <span className="text-r ed-500 text-2xl ml-2">₹3300 </span>
                   </div>
                 </li>
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                    Price from August 11 - {"    "}
+                    Price from August 16 - {"    "}
                     <span className="text-2xl ml-4 text-red-700">₹10000</span>
                     {"    "} {"    "}
                   </div>
@@ -468,7 +466,7 @@ function HeroSection() {
               />
               <YouTubeEmbed />
               <YouTubeEmbed1 />
-              <YouTubeEmbed2/>
+              <YouTubeEmbed2 />
             </div>
           </div>
         </section>
