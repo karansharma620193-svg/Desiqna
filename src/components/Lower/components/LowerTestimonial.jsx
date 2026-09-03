@@ -381,6 +381,44 @@ const testimonialData = [
     isImage: true,
       image: "https://res.cloudinary.com/dg3djpzq2/image/upload/v1786447073/tse_c47xfk.jpg" 
   },
+  {
+      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "https://res.cloudinary.com/dg3djpzq2/image/upload/v1788413838/5_novtgq.jpg" 
+  },
+  {
+      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "https://res.cloudinary.com/dg3djpzq2/image/upload/v1788413838/4_ehnfr6.jpg" 
+  },
+   {
+      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "https://res.cloudinary.com/dg3djpzq2/image/upload/v1788413838/3_leuywb.jpg" 
+  },
+  {
+      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "https://res.cloudinary.com/dg3djpzq2/image/upload/v1788413838/1_ws2orq.jpg" 
+  },
+   {
+      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "https://res.cloudinary.com/dg3djpzq2/image/upload/v1788413838/2_mp2rvl.jpg" 
+  },
+{
+      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "https://res.cloudinary.com/dg3djpzq2/image/upload/v1786447073/tse_c47xfk.jpg" 
+  },
+
+  
 ];
 
 
