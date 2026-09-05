@@ -417,6 +417,12 @@ const testimonialData = [
     isImage: true,
       image: "https://res.cloudinary.com/dg3djpzq2/image/upload/v1786447073/tse_c47xfk.jpg" 
   },
+  {
+      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "https://res.cloudinary.com/dg3djpzq2/image/upload/v1788586570/jj_w6zemt.jpg" 
+  },
 
   
 ];
