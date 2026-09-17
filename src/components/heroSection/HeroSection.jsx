@@ -377,11 +377,13 @@ function HeroSection() {
 
                 {/* Another Button */}
                 <a
-                  aria-label="whatsapp"
-                  href="https://wa.me/9798316854"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
+  aria-label="WhatsApp"
+  href="https://wa.me/919798316854"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  WhatsApp
+</a>
                   <button
                     role="button"
                     className="border-2 rounded-lg border-green-500 relative h-12 w-52 overflow-hidden bg-white px-3 text-green-600 shadow-2xl transition-all 
