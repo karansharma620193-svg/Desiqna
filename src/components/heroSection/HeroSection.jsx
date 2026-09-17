@@ -382,7 +382,7 @@ function HeroSection() {
   target="_blank"
   rel="noopener noreferrer"
 >
-  WhatsApp
+  
 
                   <button
                     role="button"
