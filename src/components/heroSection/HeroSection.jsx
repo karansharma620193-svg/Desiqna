@@ -328,7 +328,7 @@ function HeroSection() {
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
                     Price from 20th Oct {"   "} :
-                    <span className="text-2xl  pl-4 text-red-700">₹10000</span>
+                    <span className="text-2xl  pl-5 text-red-700">₹10000</span>
                     {"    "} {"    "}
                   </div>
                 </li>
