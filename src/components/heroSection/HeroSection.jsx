@@ -344,7 +344,7 @@ function HeroSection() {
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
                     Extra discount only for today due to Dussehra offer : <del className="text-red-600 text-2xl pl-2">₹5000</del> {"    "}
-                    <span className="text-r ed-500 text-2xl pl-2">₹3250 </span>
+                    <span className="text-r ed-500 text-2xl pl-2">₹3300 </span>
                   </div>
                 </li>
               </ol>
