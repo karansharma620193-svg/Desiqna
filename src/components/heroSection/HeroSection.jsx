@@ -237,7 +237,7 @@ function HeroSection() {
                       System Design -{" "}
                       <a
                         className="text-blue-500 px-1"
-                        href="https://youtu.be/dtRsscVAEyo?si=cZkzDogc_cTmy5-Y"
+                        href="https://youtu.be/T2qjS2uD-EI?si=64P6oLU3AL1Q1yXM"
                       >
                         {" "}
                         Example1{" "}
@@ -245,10 +245,19 @@ function HeroSection() {
                     </p>
                     <a
                       className="text-blue-500 px-1"
-                      href="https://youtu.be/fCE0O16NazE?si=wYQX83JKq-vSgZCf"
+                      href="https://youtu.be/dtRsscVAEyo?si=cZkzDogc_cTmy5-Y"
                     >
                       {" "}
                       Example2{" "}
+                    </a>{" "}
+                    {"  "}
+
+                     <a
+                      className="text-blue-500 px-1"
+                      href="https://youtu.be/fCE0O16NazE?si=wYQX83JKq-vSgZCf"
+                    >
+                      {" "}
+                      Example3{" "}
                     </a>{" "}
                     {"  "}
                   </div>
@@ -327,7 +336,7 @@ function HeroSection() {
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                    Price from 24th Oct {"   "} :
+                    Price for November Cohort  {"   "} :
                     <span className="text-2xl  pl-5 text-red-700">₹10000</span>
                     {"    "} {"    "}
                   </div>
@@ -336,17 +345,17 @@ function HeroSection() {
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                    Special Offer valid till Oct 23 : <del className="text-red-600 text-2xl pl-2">₹10000</del> {"    "}
-                    <span className="text-r ed-500 text-2xl ml-2">₹5000 </span>
+                    Special Offer valid on October Cohort : <del className="text-red-600 text-2xl pl-2">₹ 10000</del> {"    "}
+                    <span className="text-r ed-500 text-2xl ml-2">₹ 3300 </span>
                   </div>
                 </li>
-                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
+                 {/* <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
                     Extra discount only for today due to Dussehra offer : <del className="text-red-600 text-2xl pl-2">₹5000</del> {"    "}
                     <span className="text-r ed-500 text-2xl pl-2">₹3300 </span>
                   </div>
-                </li>
+                </li> */}
               </ol>
 
               <div className="flex flex-wrap gap-4 md:justify-start">
