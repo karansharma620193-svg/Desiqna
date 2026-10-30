@@ -349,6 +349,14 @@ function HeroSection() {
                     <span className="text-r ed-500 text-2xl ml-2">₹ 3300 </span>
                   </div>
                 </li>
+
+                <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
+                  <div className="flex items-start">
+                    <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
+                    500+ Recent  Job Referrals given to Cohort Students : {" "} <a className="text-blue-600 text-2xl pl-3" href="https://www.youtube.com/@kumarkdsa/posts">Referrals</a>
+                   
+                  </div>
+                </li>
                  {/* <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />

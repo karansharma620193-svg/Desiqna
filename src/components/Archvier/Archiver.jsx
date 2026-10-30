@@ -5,7 +5,7 @@ const CardComponent = () => {
   const data = [
     {
      subtitle: "Tier-3 College to OffCampus SDE- Internship Offer from Adobe",
-    imageSrc: "./Photo/1.png",
+    imageSrc: "https://res.cloudinary.com/dg3djpzq2/image/upload/v1793381337/anany_jlkytl.png",
     content: "Kumar K student cracks OffCampus Adobe SDE internship offer after 8 months of high level DSA + OA + CP training and 1-1 Mentorship",
     student: "Anya Sharma",
     companyLogo: "https://imgs.search.brave.com/nD3yKjOY9c2xNAOXoGzR2sFxNjutwgRAjaqLjhWa1pA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/cy13b3JsZC5uZXQv/d3AtY29udGVudC91/cGxvYWRzLzIwMjAv/MDYvQWRvYmUtTG9n/by0xOTkzLTIwMTQt/NzAweDM5NC5wbmc",
@@ -15,14 +15,14 @@ const CardComponent = () => {
     content: "Kumar K Mentoring Student cracks off-campus SDE-offer from Amazon after 8 months of advanced DSA(OA + CP) training",
     companyLogo:"https://imgs.search.brave.com/we4J9Nce1CapScBva4Ygw_EXcYv5Jcson02x0CePSjs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly8xMDAw/bG9nb3MubmV0L3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDE2LzEw/L0FtYXpvbi1Mb2dv/LTIwMDAtNTAweDI4/MS5wbmc",
     student: "Aman Advani",
-    imageSrc: "./Photo/Amazon1.png",
+    imageSrc: "https://res.cloudinary.com/dg3djpzq2/image/upload/v1793380593/Aman_oa30fg.jpg",
 },
     
     {
     
-     imageSrc: './Photo/Amazon1.jpeg',
+     imageSrc: 'https://res.cloudinary.com/dg3djpzq2/image/upload/v1793380920/vyom_uwratd.jpg',
     subtitle: 'SDE Offer Amazon', 
-     content: 'Kumar K student cracks  Off campus Amazon  SDE  internship offer after 8 months of high level DSA + OA + CP training and 1-1 Mentorship',
+     content: 'Kumar K student cracks  Off campus Amazon  SDE  internship through 8 months of advanced DSA, OA & Competitive Programming achieved through consistent practice and 1:1 mentorship.Hard work, dedication, and the right guidance pay off!',
      student:'Vyom Goyal',
      companyLogo:'https://imgs.search.brave.com/we4J9Nce1CapScBva4Ygw_EXcYv5Jcson02x0CePSjs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly8xMDAw/bG9nb3MubmV0L3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDE2LzEw/L0FtYXpvbi1Mb2dv/LTIwMDAtNTAweDI4/MS5wbmc'
    
@@ -46,10 +46,10 @@ const CardComponent = () => {
 
   {
     
-     imageSrc: 'https://imgs.search.brave.com/5z8wlMkKBJC0d1vycRnemHMEvA38xVagWOSic6ENoJg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tZWRp/YS5nZXR0eWltYWdl/cy5jb20vaWQvMTAw/NDcxMjI0Mi9waG90/by9hLXlvdW5nLWlu/ZGlhbi13b21hbi13/b3JraW5nLWluLWEt/cmVzdGF1cmFudC5q/cGc_cz02MTJ4NjEy/Jnc9MCZrPTIwJmM9/T3lwUGQxUU1IYmRZ/UTFLQ1hxczF0Q1hK/eHBYZkNlc1p4SG5I/TXBxc240RT0',
-    subtitle: 'SDE Offer Nutanix 60LPA', 
-     content: 'Kumar K student cracks  60LPA SDE offer from Nutanix after 8 months of high level DSA + OA + CP training and 1-1 Mentorship',
-     student:'Charul',
+     imageSrc: 'https://res.cloudinary.com/dg3djpzq2/image/upload/v1793380411/charul_hxm7gi.jpg',
+    subtitle: 'MTS Offer Nutanix 60LPA', 
+     content: 'Kumar K student cracks  60LPA MTS offer from Nutanix after 8 months of high level DSA + OA + CP training and 1-1 Mentorship',
+     student:'Charul Shaharey',
      companyLogo:'https://imgs.search.brave.com/XM51Jte_QPvQc1XDvKnNbGcDij2ovYyKVQwSMgcMuaA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly8xMDAw/bG9nb3MubmV0L3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDE5LzEw/L051dGFuaXgtTG9n/by01MDB4MjgxLnBu/Zw'
    
    },
@@ -93,7 +93,7 @@ const CardComponent = () => {
      companyLogo:'https://imgs.search.brave.com/cuHY22aFSzcRM6cHiGZEgGw29EzGiTAhLjBfeo2NnlY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wNzIv/Njc4LzE3Ni9zbWFs/bC9nb29nbGUtbG9n/by1pY29uLWZyZWUt/cG5nLnBuZw'
    },
    { 
-    imageSrc: 'shivam.jpg',
+    imageSrc: 'https://res.cloudinary.com/dg3djpzq2/image/upload/v1793381624/shivam_ccdc5v.jpg',
     subtitle: 'Kumar K Student Cracks offer from Google!', 
      content: 'Kumar K Mentoring Student cracks  offer from Google after 8 months of advanced DSA(OA + CP) training',
      student:'Shivam Kumar',
