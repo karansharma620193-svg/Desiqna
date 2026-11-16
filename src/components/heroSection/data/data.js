@@ -5,7 +5,7 @@ export const data = {
   h2: "Personalized Training",
   subh1: ` & 1-1 Mentoring`,
   subh2: `Program`,
-  ul1: `Daily Live DSA Class (Online Test + Interview Prep + Competitive Programming) + Doubt Session from Mon-Sun`,
+  ul1: `Daily Live DSA Class (Online Assessments + Interview Prep + Competitive Programming) + Doubt Sessions from Mon-Sun`,
   ul2: `Students from Tier-3 colleges have Cracked 20LPA+offer in the last 10 months`,
   ul3: `851+ Hours Structured DSA Course (Online Assessments + Interviews + Competitive Programming) with 24/7 Doubt Support `,
   ul5: `1-1 Personalized Mentoring + Daily Live Training By Kumar K Sir(SDE @ Amazon)`,
