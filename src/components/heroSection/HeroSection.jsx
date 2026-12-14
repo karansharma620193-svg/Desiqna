@@ -404,7 +404,7 @@ function HeroSection() {
                 {/* Another Button */}
                 <a
   aria-label="WhatsApp"
-  href="https://wa.me/7250356576"
+  href="https://wa.me/919798316854"
   target="_blank"
   rel="noopener noreferrer"
 >
