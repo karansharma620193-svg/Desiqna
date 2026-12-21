@@ -1,95 +1,133 @@
 import React from 'react'
-import { Menu, X, Sparkles } from 'lucide-react'
-import { Link } from "react-router-dom";
+import { Menu, X, ArrowRight } from 'lucide-react'
+import { Link, NavLink, useLocation } from 'react-router-dom'
+
+const WHATSAPP_URL = 'https://wa.me/918879355057'
+const LINKEDIN_POST_URL =
+  'https://www.linkedin.com/feed/update/urn:li:activity:7437168456405401600/'
 
 const menuItems = [
-  {
-    name: 'Home',
-    href: '/',
-  },
-  {
-    name: 'Curriculum',
-    href: '/Curriculum',
-  },
- 
-  {
-    name: 'Top Achievers',
-    href: '/achiver',
-  },
-  {
-    name: 'Details',
-    href: '/Details',
-  },
+  { name: 'Home', href: '/' },
+  { name: 'Curriculum', href: '/Curriculum' },
+  { name: 'Top Achievers', href: '/achiver' },
+  { name: 'Details', href: '/Details' },
 ]
+
+const desktopLinkClass = ({ isActive }) =>
+  [
+    'relative px-3 py-2 text-sm font-medium transition-colors duration-200',
+    isActive
+      ? 'text-slate-900 after:absolute after:inset-x-3 after:-bottom-[17px] after:h-0.5 after:bg-red-600'
+      : 'text-slate-600 hover:text-slate-900',
+  ].join(' ')
+
+const mobileLinkClass = ({ isActive }) =>
+  [
+    'block rounded-md px-3 py-2.5 text-base font-medium transition-colors',
+    isActive
+      ? 'bg-slate-100 text-slate-900'
+      : 'text-slate-600 hover:bg-slate-50 hover:text-slate-900',
+  ].join(' ')
 
 export function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = React.useState(false)
+  const [showBanner, setShowBanner] = React.useState(true)
+  const location = useLocation()
 
-  const toggleMenu = () => {
-    setIsMenuOpen(!isMenuOpen)
-  }
+  // Close the mobile menu whenever the route changes
+  React.useEffect(() => {
+    setIsMenuOpen(false)
+  }, [location.pathname])
 
   return (
     <>
-      {/* Top Banner */}
-      <div className="relative w-full bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 overflow-hidden">
-        <div className="absolute inset-0 bg-black opacity-10"></div>
-        <div className="relative flex flex-col sm:flex-row justify-center items-center gap-3 sm:gap-4 px-4 py-3">
-          <div className="flex items-center gap-2">
-            <Sparkles className="w-5 h-5 text-yellow-300 animate-pulse" />
-            <h1 className="text-center text-white text-sm sm:text-base font-semibold tracking-wide">
-              Each day a student Cracks  <a className='text-blue-500' href="https://www.linkedin.com/feed/update/urn:li:activity:7437168456405401600/">20+ LPA SDE offer </a> in our program!
-            </h1>
-            <Sparkles className="w-5 h-5 text-yellow-300 animate-pulse" />
-          </div>
-          <Link to="https://wa.me/918879355057">
-            <button className="px-6 py-2 bg-white text-purple-600 font-bold text-sm rounded-full hover:bg-yellow-300 hover:text-purple-700 transition-all duration-300 transform hover:scale-105 shadow-lg">
-              Enroll Now
+      {/* Announcement bar */}
+      {showBanner && (
+        <div className="bg-slate-900 text-slate-100">
+          <div className="mx-auto flex max-w-7xl items-center justify-center gap-4 px-4 py-2 text-sm sm:px-6 lg:px-8">
+            <p className="text-center">
+              Every day, a student cracks a{' '}
+              <a
+                href={LINKEDIN_POST_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-white underline underline-offset-4 hover:text-red-300"
+              >
+                20+ LPA SDE offer
+              </a>{' '}
+              through our program.
+            </p>
+            <a
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hidden shrink-0 items-center gap-1 text-sm font-semibold text-white hover:text-red-300 sm:inline-flex"
+            >
+              Enroll now <ArrowRight className="h-4 w-4" />
+            </a>
+            <button
+              type="button"
+              onClick={() => setShowBanner(false)}
+              aria-label="Dismiss announcement"
+              className="shrink-0 rounded p-1 text-slate-400 hover:bg-slate-800 hover:text-white"
+            >
+              <X className="h-4 w-4" />
             </button>
-          </Link>
+          </div>
         </div>
-      </div>
+      )}
 
-      {/* Main Navbar */}
-      <nav className="sticky top-0 z-40 w-full bg-white border-b border-gray-200 shadow-md">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between h-16">
+      {/* Main navbar */}
+      <header className="sticky top-0 z-40 w-full border-b border-slate-200 bg-white/90 backdrop-blur">
+        <nav
+          className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8"
+          aria-label="Main navigation"
+        >
+          <div className="flex h-16 items-center justify-between">
             {/* Logo */}
-            <Link to="/" className="flex items-center space-x-3 group">
-              <div className="w-10 h-10 bg-gradient-to-br from-red-500 to-pink-600 rounded-lg flex items-center justify-center shadow-lg group-hover:shadow-xl transition-shadow">
-                <span className="text-white font-bold text-xl">D</span>
-              </div>
-              <span className="text-2xl font-bold bg-gradient-to-r from-red-600 to-pink-600 bg-clip-text text-transparent">
+            <Link to="/" className="flex items-center gap-2.5">
+              <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-red-600 text-lg font-bold text-white">
+                D
+              </span>
+              <span className="text-xl font-semibold tracking-tight text-slate-900">
                 DesiQna
               </span>
             </Link>
 
-            {/* Desktop Menu */}
-            <div className="hidden lg:flex items-center space-x-1">
+            {/* Desktop menu */}
+            <div className="hidden items-center gap-1 lg:flex">
               {menuItems.map((item) => (
-                <Link
+                <NavLink
                   key={item.name}
                   to={item.href}
-                  className="px-4 py-2 text-sm font-semibold text-gray-700 hover:text-red-600 hover:bg-red-50 rounded-lg transition-all duration-200"
+                  end={item.href === '/'}
+                  className={desktopLinkClass}
                 >
                   {item.name}
-                </Link>
+                </NavLink>
               ))}
             </div>
 
-            {/* Desktop CTA Button */}
+            {/* Desktop CTA */}
             <div className="hidden lg:block">
-              <Link to="https://wa.me/918879355057">
-                <button className="px-6 py-2.5 bg-gradient-to-r from-red-600 to-pink-600 text-white font-semibold text-sm rounded-lg hover:shadow-lg transform hover:scale-105 transition-all duration-200">
-                  Get Started
-                </button>
-              </Link>
+              <a
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center rounded-lg bg-red-600 px-5 py-2 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-red-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-red-600 focus-visible:ring-offset-2"
+              >
+                Get Started
+              </a>
             </div>
 
-            {/* Mobile Menu Button */}
+            {/* Mobile menu button */}
             <button
-              onClick={toggleMenu}
-              className="lg:hidden p-2 text-gray-700 hover:bg-gray-100 rounded-lg transition-colors"
+              type="button"
+              onClick={() => setIsMenuOpen((open) => !open)}
+              aria-expanded={isMenuOpen}
+              aria-controls="mobile-menu"
+              aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
+              className="rounded-md p-2 text-slate-700 hover:bg-slate-100 lg:hidden"
             >
               {isMenuOpen ? (
                 <X className="h-6 w-6" />
@@ -98,31 +136,37 @@ export function Navbar() {
               )}
             </button>
           </div>
-        </div>
+        </nav>
 
-        {/* Mobile Menu */}
+        {/* Mobile menu */}
         {isMenuOpen && (
-          <div className="lg:hidden border-t border-gray-200 bg-white shadow-lg">
-            <div className="px-4 py-4 space-y-2">
+          <div
+            id="mobile-menu"
+            className="border-t border-slate-200 bg-white lg:hidden"
+          >
+            <div className="space-y-1 px-4 py-4">
               {menuItems.map((item) => (
-                <Link
+                <NavLink
                   key={item.name}
                   to={item.href}
-                  onClick={() => setIsMenuOpen(false)}
-                  className="block px-4 py-3 text-base font-semibold text-gray-700 hover:text-red-600 hover:bg-red-50 rounded-lg transition-all duration-200"
+                  end={item.href === '/'}
+                  className={mobileLinkClass}
                 >
                   {item.name}
-                </Link>
+                </NavLink>
               ))}
-              <Link to="https://wa.me/918879355057" className="block pt-2">
-                <button className="w-full px-6 py-3 bg-gradient-to-r from-red-600 to-pink-600 text-white font-semibold text-sm rounded-lg hover:shadow-lg transition-all duration-200">
-                  Get Started
-                </button>
-              </Link>
+              <a
+                href={WHATSAPP_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-3 block rounded-lg bg-red-600 px-4 py-3 text-center text-sm font-semibold text-white hover:bg-red-700"
+              >
+                Get Started
+              </a>
             </div>
           </div>
         )}
-      </nav>
+      </header>
     </>
   )
 }

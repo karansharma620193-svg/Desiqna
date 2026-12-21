@@ -168,7 +168,9 @@ section {
   body {
     background-attachment: scroll;
   }
-
+html {
+  scroll-behavior: smooth;
+}
   .top-enroll-btn {
     font-size: 12px;
     width: 90px;

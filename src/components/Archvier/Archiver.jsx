@@ -1,8 +1,9 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 
-const CardComponent = () => {
+const PAGE_SIZE = 12;
+
   // Sample data (replace this with your actual data)
-  const data = [
+const data = [
     {
      subtitle: "Tier-3 College to OffCampus SDE- Internship Offer from Adobe",
     imageSrc: "https://res.cloudinary.com/dg3djpzq2/image/upload/v1793381337/anany_jlkytl.png",
@@ -839,42 +840,82 @@ const CardComponent = () => {
    
   ];
 
-  const [cardsToShow, setCardsToShow] = useState(100);
-  const [cards, setCards] = useState(data);
+const initials = (name) =>
+  name.split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0].toUpperCase()).join("");
 
-  const handleViewMore = () => {
-    setCardsToShow(cards.length); // Show all cards
-  };
+const SelectionCard = ({ card }) => {
+  const [photoFailed, setPhotoFailed] = useState(false);
+  const [logoFailed, setLogoFailed] = useState(false);
+  const [open, setOpen] = useState(false);
+
+  const name = card.student.trim().replace(/\.$/, "");
+  const story = card.content.trim();
+  const photo = card.imageSrc.trim();
 
   return (
-    <section className="text-gray-600 body-font bg-gradient-to-r to-red-50 from-yellow-100">
-      <div className="container px-5 py-24 mx-auto">
-        <div className="flex flex-wrap w-full mb-20">
-          <div className="lg:w-1/2 w-full mb-6 lg:mb-0 ">
-            <h1 className="sm:text-3xl text-2xl font-medium title-font mb-2 textc text-gray-900">Our 100    Recent Selections</h1>
-            <div className="h-1 w-20 bg-indigo-500 rounded"></div>
-          </div> 
+    <article className="group flex flex-col overflow-hidden rounded-2xl border border-red-100 bg-white shadow-md transition duration-300 hover:-translate-y-1 hover:shadow-xl">
+      {/* Photo: shown in full, with a soft blurred copy filling the empty space */}
+      <div className="relative aspect-[4/3] overflow-hidden bg-red-50">
+        {photoFailed ? (
+          <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-red-500 to-red-700 text-4xl font-bold text-white">
+            {initials(name)}
+          </div>
+        ) : (
+          <>
+            <img src={photo} alt="" aria-hidden="true" loading="lazy" className="absolute inset-0 h-full w-full scale-110 object-cover opacity-40 blur-xl" />
+            <img src={photo} alt={name} loading="lazy" onError={() => setPhotoFailed(true)} className="relative h-full w-full object-contain transition duration-500 group-hover:scale-105" />
+          </>
+        )}
+      </div>
+
+      <div className="flex flex-1 flex-col p-5">
+        <div className="flex items-center gap-3">
+          {!logoFailed && (
+            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-slate-100 bg-white p-1.5 shadow-sm">
+              <img src={card.companyLogo} alt="Company logo" loading="lazy" onError={() => setLogoFailed(true)} className="max-h-full max-w-full object-contain" />
+            </span>
+          )}
+          <h3 className="min-w-0 text-base font-bold leading-snug text-slate-900">{name}</h3>
         </div>
-        <div className="flex flex-wrap -m-4">
-          {cards.slice(0, cardsToShow).map((card, index) => (
-            <div key={index} className="xl:w-1/4 md:w-1/2 p-4">
-              <div className=" bg-white rounded-lg p-6 shadow-lg hover:shadow-lg transition duration-400">
-              <img className="h-50 rounded w-full object-cover object-center mb-6" src={card.imageSrc}
-               alt="content" />
-                <h2 className="text-lg text-gray-900   font-sans font-medium  mb-4">{card.content}</h2>
-                <div className="flex items-center justify-between">
-                  <p className="leading-relaxed text-base font-bold text-black">{card.student}</p>
-                  <img src={card.companyLogo} className="w-8 h-8 object-cover rounded-full" alt="company logo" />
-                </div>
-              </div>
-            </div>
+
+        <p className={`mt-3 text-sm leading-relaxed text-slate-600 ${open ? "" : "line-clamp-3"}`}>
+          {story}
+        </p>
+        {story.length > 110 && (
+          <button type="button" onClick={() => setOpen((v) => !v)} aria-expanded={open} className="mt-2 self-start text-sm font-semibold text-red-500 hover:text-red-700">
+            {open ? "Show less" : "Read more"}
+          </button>
+        )}
+      </div>
+    </article>
+  );
+};
+
+const CardComponent = () => {
+  const [visible, setVisible] = useState(PAGE_SIZE);
+  const remaining = data.length - visible;
+
+  return (
+    <section className="bg-gradient-to-r from-yellow-100 to-red-50 px-4 py-16 sm:py-20">
+      <div className="mx-auto max-w-7xl">
+        <div className="mx-auto mb-12 max-w-3xl text-center">
+          <p className="text-sm font-semibold uppercase tracking-wider text-red-500">Success stories</p>
+          <h2 className="mt-2 text-3xl font-bold uppercase text-gray-700 sm:text-4xl">Our 100 Recent Selections</h2>
+          <div className="mx-auto mt-4 h-1 w-20 rounded-full bg-red-500" />
+        </div>
+
+        <div className="grid items-start gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          {data.slice(0, visible).map((card) => (
+            <SelectionCard key={card.student + card.imageSrc} card={card} />
           ))}
         </div>
-        {cardsToShow < cards.length && (
-          <div className='flex flex-col items-center justify-center'>
-            <button className="mt-8 bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded" onClick={handleViewMore}>
+
+        {remaining > 0 && (
+          <div className="mt-10 text-center">
+            <button type="button" onClick={() => setVisible((v) => v + PAGE_SIZE)} className="rounded-lg bg-red-500 px-8 py-3 text-sm font-semibold text-white shadow-md shadow-red-200 transition hover:-translate-y-0.5 hover:bg-red-600">
               View More
             </button>
+            <p className="mt-3 text-sm text-slate-500">Showing {visible} of {data.length}</p>
           </div>
         )}
       </div>
