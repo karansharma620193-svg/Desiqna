@@ -2,8 +2,8 @@ import React from "react";
 
 const YouTubeEmbed = () => {
   return (
-    <div className="flex justify-center items-center py-8 ">
-      <div className="w-full max-w-3xl aspect-video rounded-2xl overflow-hidden shadow-lg">
+    <div className="flex justify-center items-center px-4 py-10">
+      <div className="w-full max-w-4xl aspect-video rounded-2xl overflow-hidden border border-gray-200 shadow-lg">
         <iframe
           className="w-full h-full"
           src="https://www.youtube.com/embed/q8UAJyGISmQ"

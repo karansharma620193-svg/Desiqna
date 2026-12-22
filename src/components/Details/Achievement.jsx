@@ -5,8 +5,8 @@ const stories = [
  {
     company: "Amazon",
     package: "₹25 LPA",
-    color: "from-green-500 to-teal-500",
-    video: "hhttps://www.youtube.com/embed/8awJisQrdmQ",
+    color: "from-red-700 to-red-700",
+    video: "https://www.youtube.com/embed/8awJisQrdmQ",
     studentName: "Aman Advani",
     role: "Software Engineer ",
     experience: "Special Podcast video of Kumar K Sir with his student who cracked OffCampus 50 LPA SDE offer from Amazon ",
@@ -15,7 +15,7 @@ const stories = [
   {
     company: "Nutanix",
     package: "₹2 Cr Package",
-    color: "from-yellow-400 to-orange-500",
+    color: "from-red-700 to-red-700",
     video: "https://www.youtube.com/embed/Lb6p-xqWBAY",
     studentName: "Yash Singhania",
     role: " Software Engineer",
@@ -26,7 +26,7 @@ const stories = [
    {
     company: "Microsoft",
     package: "₹50 LPA",
-    color: "from-green-500 to-teal-500",
+    color: "from-red-700 to-red-700",
     video: "https://www.youtube.com/embed/8w0dh34hJNM",
     studentName: "Vinita",
     role: "Software Engineer ",
@@ -37,7 +37,7 @@ const stories = [
   {
     company: "Amazon",
     package: "₹51 LPA",
-    color: "from-orange-500 to-red-500",
+    color: "from-red-700 to-red-700",
     video: "https://www.youtube.com/embed/IM8eEgGE5DQ",
     studentName: "Sukriti Sinha",
     role: "SDE-1",
@@ -47,7 +47,7 @@ const stories = [
   {
     company: "Google",
     package: "₹60 LPA",
-    color: "from-red-500 to-pink-500",
+    color: "from-red-700 to-red-700",
     video: "https://www.youtube.com/embed/j1SOLU_UVkI",
     studentName: "Achyut Gupta",
     role: "Software Engineer",
@@ -57,7 +57,7 @@ const stories = [
   {
     company: "PhonePe",
     package: "₹35 LPA",
-    color: "from-purple-500 to-pink-500",
+    color: "from-red-700 to-red-700",
     video: "https://www.youtube.com/embed/TPflr5lu4F4",
     studentName: "MD ISTAKHAR ANSARIMD",
     role: "Full Stack Developer",
@@ -68,7 +68,7 @@ const stories = [
   {
     company: "BCG(X)",
     package: "₹38 LPA",
-    color: "from-blue-500 to-cyan-500",
+    color: "from-red-700 to-red-700",
     video: "https://www.youtube.com/embed/U9GGuv2xbV4",
     studentName: "Anind Jha.",
     role: "𝐒𝐃𝐄-2",
@@ -78,7 +78,7 @@ const stories = [
   {
     company: "LinkedIn",
     package: "₹40 LPA",
-    color: "from-indigo-500 to-blue-600",
+    color: "from-red-700 to-red-700",
     video: "https://www.youtube.com/embed/iCIa-hY3Ov4",
     studentName: "Pranav Kulkarni",
     role: "Software Engineer",
@@ -90,7 +90,7 @@ const stories = [
   {
     company: "Amazon",
     package: "₹51 LPA",
-    color: "from-indigo-500 to-blue-600",
+    color: "from-red-700 to-red-700",
     video: "https://www.youtube.com/embed/6pkkepj5XlQ",
     studentName: "Dev Madan",
     role: "Software Engineer",
@@ -103,16 +103,16 @@ export default function SuccessStories() {
   const [selectedStory, setSelectedStory] = useState(null);
 
   return (
-    <section className="py-20 bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50">
+    <section className="py-16 ">
       <div className="container mx-auto px-4">
         {/* Header Section */}
         <div className="text-center mb-16">
-          <div className="inline-block p-3 bg-gradient-to-r from-green-100 to-blue-100 rounded-full mb-6">
+          <div className="inline-block p-3 bg-red-100 rounded-full mb-6">
             <div className="bg-white rounded-full p-3">
               <span className="text-3xl">🏆</span>
             </div>
           </div>
-          <h2 className="text-5xl font-bold bg-gradient-to-r from-gray-800 to-gray-600 bg-clip-text text-transparent mb-4">
+          <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight text-gray-900 mb-4">
             Dreams Realized, Lives Transformed
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
@@ -121,28 +121,28 @@ export default function SuccessStories() {
           </p>
 
           {/* Stats Banner */}
-          <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-white/50 max-w-4xl mx-auto">
+          <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-gray-200 max-w-4xl mx-auto">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-600 mb-1">
+                <div className="text-3xl font-bold text-red-700 mb-1">
                   ₹2Cr+
                 </div>
                 <div className="text-sm text-gray-600">Highest Package</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-1">
+                <div className="text-3xl font-bold text-red-700 mb-1">
                   1100+
                 </div>
                 <div className="text-sm text-gray-600">Success Stories</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-purple-600 mb-1">
+                <div className="text-3xl font-bold text-red-700 mb-1">
                   95%
                 </div>
                 <div className="text-sm text-gray-600">Placement Rate</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-orange-600 mb-1">
+                <div className="text-3xl font-bold text-red-700 mb-1">
                   FAANG
                 </div>
                 <div className="text-sm text-gray-600">Companies</div>
@@ -158,11 +158,11 @@ export default function SuccessStories() {
             return (
               <div
                 key={index}
-                className={`group relative bg-gradient-to-br ${story.color} p-6 rounded-2xl text-white transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-2xl cursor-pointer overflow-hidden`}
+                className={`group relative bg-white border border-gray-200 p-6 rounded-2xl text-gray-900 transition-shadow shadow-sm hover:shadow-lg cursor-pointer overflow-hidden`}
                 onClick={() => setSelectedStory(story)}
               >
                 {/* Background Pattern */}
-                <div className="absolute inset-0 opacity-10">
+                <div className="hidden">
                   <div className="absolute top-0 right-0 w-32 h-32 bg-white rounded-full transform translate-x-16 -translate-y-16"></div>
                   <div className="absolute bottom-0 left-0 w-24 h-24 bg-white rounded-full transform -translate-x-12 translate-y-12"></div>
                 </div>
@@ -176,7 +176,7 @@ export default function SuccessStories() {
 
                   {/* Package */}
                   <div className="mb-4">
-                    <div className="text-3xl font-bold mb-1">
+                    <div className="text-3xl font-extrabold text-red-700 mb-1">
                       {story.package}
                     </div>
                     <div className="text-sm opacity-90">{story.role}</div>
@@ -200,7 +200,7 @@ export default function SuccessStories() {
                     {story.tags.map((tag, i) => (
                       <span
                         key={i}
-                        className="px-2 py-1 bg-white/20 rounded-full text-xs font-medium"
+                        className="px-2 py-1 bg-gray-100 text-gray-700 rounded-full text-xs font-medium"
                       >
                         {tag}
                       </span>
@@ -228,7 +228,7 @@ export default function SuccessStories() {
 
         {/* Call to Action */}
         {/* <div className="text-center">
-          <div className="bg-white rounded-2xl p-8 shadow-lg border border-white/50 max-w-2xl mx-auto">
+          <div className="bg-white rounded-2xl p-8 shadow-lg border border-gray-200 max-w-2xl mx-auto">
             <h3 className="text-2xl font-bold text-gray-800 mb-4">
               Ready to Write Your Success Story?
             </h3>
@@ -236,7 +236,7 @@ export default function SuccessStories() {
               Join thousands of students who transformed their careers with us.
             </p>
             <div className="flex gap-4 justify-center">
-              <button className="px-8 py-3 bg-gradient-to-r from-blue-600 to-purple-600 text-white font-semibold rounded-xl shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300">
+              <button className="px-8 py-3 bg-gray-900 text-white font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300">
                 Start Your Journey
               </button>
               <button className="px-8 py-3 border-2 border-gray-300 text-gray-700 rounded-xl hover:bg-gray-50 transition-all duration-300">

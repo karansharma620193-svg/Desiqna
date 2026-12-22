@@ -33,21 +33,21 @@ const networkStats = [
     number: "500+",
     title: "Partner Companies",
     description: "Direct connections with top tech firms worldwide",
-    color: "from-blue-500 to-cyan-500",
+    color: "from-red-700 to-red-700",
   },
   {
     icon: "👥",
     number: "2000+",
     title: "Alumni Network",
     description: "Former students now working in FAANG & unicorns",
-    color: "from-purple-500 to-pink-500",
+    color: "from-red-700 to-red-700",
   },
   {
     icon: "⚡",
     number: "3x Faster",
     title: "Hiring Process",
     description: "Skip initial screening rounds with referrals",
-    color: "from-green-500 to-emerald-500",
+    color: "from-red-700 to-red-700",
   },
 ];
 
@@ -79,7 +79,7 @@ function VideoEmbed({ item }) {
         <img
           src={item.src}
           alt={item.title}
-          className="w-full h-auto object-contain transition-transform duration-500 hover:scale-105"
+          className="w-full h-auto object-contain transition-transform duration-500"
         />
         <div className="absolute bottom-0 left-0 right-0 bg-black/60 text-white p-4 rounded-b-2xl">
           <h4 className="text-lg font-bold">{item.title}</h4>
@@ -120,9 +120,9 @@ function VideoEmbed({ item }) {
 
 export default function ReferralSupport() {
   return (
-    <section className="py-20 bg-gradient-to-br from-gray-50 via-white to-blue-50 relative overflow-hidden">
+    <section className="py-16 relative overflow-hidden">
       {/* Background Pattern */}
-      <div className="absolute inset-0 opacity-5">
+      <div className="hidden">
         <div className="absolute top-0 left-0 w-96 h-96 bg-blue-200 rounded-full transform -translate-x-48 -translate-y-48"></div>
         <div className="absolute bottom-0 right-0 w-96 h-96 bg-purple-200 rounded-full transform translate-x-48 translate-y-48"></div>
         <div className="absolute top-1/2 left-1/2 w-64 h-64 bg-indigo-200 rounded-full transform -translate-x-32 -translate-y-32"></div>
@@ -131,12 +131,12 @@ export default function ReferralSupport() {
       <div className="container mx-auto px-4 relative z-10">
         {/* Header */}
         <div className="text-center mb-16">
-          <div className="inline-block p-4 bg-gradient-to-r from-blue-100 to-purple-100 rounded-full mb-6">
+          <div className="inline-block p-4 bg-red-100 rounded-full mb-6">
             <div className="bg-white rounded-full p-2 shadow-sm">
               <span className="text-4xl">📌</span>
             </div>
           </div>
-          <h2 className="text-5xl font-bold bg-gradient-to-r from-gray-800 to-gray-600 bg-clip-text text-transparent mb-4">
+          <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight text-gray-900 mb-4">
             Premium Job Referrals
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
@@ -161,10 +161,10 @@ export default function ReferralSupport() {
             {networkStats.map((stat, index) => (
               <div
                 key={index}
-                className={`bg-gradient-to-r ${stat.color} rounded-2xl p-6 text-white shadow-lg hover:shadow-xl transition-all duration-500 transform hover:scale-105 hover:-translate-y-1`}
+                className={`bg-white border border-gray-200 rounded-2xl p-6 text-gray-900 shadow-sm`}
               >
                 <div className="flex items-center gap-4">
-                  <div className="text-3xl bg-white/20 rounded-full p-3">
+                  <div className="text-3xl bg-red-100 rounded-full p-3">
                     {stat.icon}
                   </div>
                   <div className="flex-1">
@@ -179,7 +179,7 @@ export default function ReferralSupport() {
             ))}
 
             {/* Companies */}
-            <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-white/50">
+            <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-gray-200">
               <h4 className="text-gray-800 font-bold text-lg mb-4 text-center">
                 Companies in Our Network
               </h4>
@@ -187,7 +187,7 @@ export default function ReferralSupport() {
                 {topCompanies.map((company, index) => (
                   <span
                     key={index}
-                    className="bg-gray-100 hover:bg-gray-200 text-gray-700 px-3 py-2 rounded-full text-sm font-medium transition-all duration-300 hover:scale-105"
+                    className="bg-gray-100 hover:bg-gray-200 text-gray-700 px-3 py-2 rounded-full text-sm font-medium transition-all duration-300"
                   >
                     {company}
                   </span>
@@ -196,12 +196,12 @@ export default function ReferralSupport() {
             </div>
 
             {/* Success Message */}
-            <div className="bg-gradient-to-r from-blue-500 to-purple-600 rounded-2xl p-6 shadow-lg text-white text-center">
-              <div className="text-3xl mb-3 bg-white/20 rounded-full w-16 h-16 flex items-center justify-center mx-auto">
+            <div className="bg-gray-900 rounded-2xl p-6 shadow-lg text-white text-center">
+              <div className="text-3xl mb-3 bg-white/10 rounded-full w-16 h-16 flex items-center justify-center mx-auto">
                 🎯
               </div>
               <h4 className="font-bold text-lg mb-3">Ready to Get Referred?</h4>
-              <p className="text-blue-100 mb-4 leading-relaxed">
+              <p className="text-gray-300 mb-4 leading-relaxed">
                 Join our program and get direct access to hiring managers and
                 senior engineers at top companies. Skip the long application
                 queues!
@@ -211,7 +211,7 @@ export default function ReferralSupport() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <button className="bg-white text-blue-600 px-6 py-3 rounded-2xl font-bold hover:bg-gray-100 transition-all duration-300 hover:scale-105 shadow-lg">
+                <button className="bg-red-700 text-white px-6 py-3 rounded-lg font-bold hover:bg-red-800 transition-colors">
                   Start Your Referral Journey
                 </button>
               </a>

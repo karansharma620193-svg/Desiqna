@@ -1,28 +1,31 @@
 // src/components/TrainingMethodology.jsx
 import React from "react";
 
+const card = "bg-white rounded-xl border border-gray-200 p-6";
+const cardTitle = "text-xl font-bold text-gray-900 mb-2";
+
 export default function TrainingMethod() {
   return (
-    <div className="container mx-auto px-6 py-12">
-      <section className="bg-gradient-to-r from-blue-50 to-white rounded-2xl shadow-xl p-10 border-l-8 border-blue-600">
+    <div className="container mx-auto px-4 py-12">
+      <section className="bg-white rounded-2xl border border-gray-200 shadow-sm p-6 md:p-10">
         {/* Title */}
-        <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
+        <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight text-gray-900 mb-6">
           🚀 Training Methodology
         </h2>
 
         {/* Success Story */}
-        <div className="bg-white border rounded-xl shadow-md p-6 mb-8">
-          <p className="text-lg font-semibold text-gray-800 mb-3">
+        <div className="bg-gray-900 rounded-xl p-6 mb-8 text-white">
+          <p className="text-lg font-bold mb-3">
             🏆 Kumar K student achieves{" "}
-            <span className="text-blue-600">World Rank 50 / 25,000</span> in
+            <span className="text-blue-300">World Rank 50 / 25,000</span> in
             LeetCode Weekly  DSA Contest after{" "} completing our{" "}
-            <span className="text-green-600">851hr hard level DSA + OA + CP  Course</span>.
+            <span className="text-blue-300">851hr hard level DSA + OA + CP  Course</span>.
           </p>
           <a
             href="https://www.linkedin.com/posts/vinit-tekwani_leetcode-leetcodecontest-dsa-activity-7164664196817674240-FTHM/?utm_source=share&utm_medium=member_desktop"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block mt-3 bg-blue-600 text-white px-5 py-2 rounded-xl font-medium hover:bg-blue-700 transition-all duration-300"
+            className="inline-block mt-3 bg-red-700 text-white px-5 py-2.5 rounded-lg font-bold hover:bg-red-800 transition-colors"
           >
             🔗 See LinkedIn Post
           </a>
@@ -32,47 +35,45 @@ export default function TrainingMethod() {
         <div className="space-y-5">
           <p className="text-gray-700 text-lg leading-relaxed">
             We train in a{" "}
-            <span className="font-semibold text-blue-600">very different way</span>{" "}
+            <span className="font-bold text-red-700">very different way</span>{" "}
             – focusing not just on easy popular interview questions, but also on{" "}
-            <span className="font-semibold text-red-600">
+            <span className="font-bold text-red-700">
               hard unseen OA problems of top tech companies
             </span>{" "}
             and{" "}
-            <span className="font-semibold text-green-600">
-              contest-level problems
-            </span>
+            <span className="font-bold text-red-700">contest-level problems</span>
             .
           </p>
 
           <p className="text-gray-700 text-lg leading-relaxed">
             Our students develop{" "}
-            <span className="font-semibold">deep problem-solving skills</span> and
+            <span className="font-bold">deep problem-solving skills</span> and
             the ability to tackle{" "}
-            <span className="italic text-blue-700">new unseen questions</span>{" "}
+            <span className="italic text-red-800">new unseen questions</span>{" "}
             confidently.
           </p>
         </div>
 
         {/* Highlights in Cards */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
-          <div className="bg-white rounded-xl shadow-md p-6 border-l-4 border-green-500">
-            <h3 className="text-xl font-semibold mb-2">👨‍🏫 Custom Batches</h3>
+          <div className={card}>
+            <h3 className={cardTitle}>👨‍🏫 Custom Batches</h3>
             <p className="text-gray-600">
               Separate training for <b>Beginners</b>, <b>Intermediate</b>, and{" "}
               <b>Advanced</b> levels.
             </p>
           </div>
 
-          <div className="bg-white rounded-xl shadow-md p-6 border-l-4 border-blue-500">
-            <h3 className="text-xl font-semibold mb-2">🤝 Personal Attention</h3>
+          <div className={card}>
+            <h3 className={cardTitle}>🤝 Personal Attention</h3>
             <p className="text-gray-600">
               Every student is guided personally with{" "}
               <b>daily progress tracking</b> so no one goes off-track.
             </p>
           </div>
 
-          <div className="bg-white rounded-xl shadow-md p-6 border-l-4 border-purple-500">
-            <h3 className="text-xl font-semibold mb-2">💬 24x7 Doubt Support</h3>
+          <div className={card}>
+            <h3 className={cardTitle}>💬 24x7 Doubt Support</h3>
             <p className="text-gray-600">
               Get instant help for even the{" "}
               <b>hardest DSA problems inside & outside</b> the course.

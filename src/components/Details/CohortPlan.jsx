@@ -14,8 +14,8 @@ const plans = {
     duration: "8 Months",
     level: "Intermediate → Advanced",
     icon: <Star className="w-6 h-6" />,
-    color: "from-purple-500 to-pink-500",
-    bgColor: "bg-gradient-to-br from-purple-50 to-pink-50",
+    color: "from-red-700 to-red-700",
+    bgColor: "bg-white",
     content: `- Hashing(+ Arrays) + Prefix/Suffix - Concepts from Basics to Advanced
 - Two Pointer + Sliding Window
 - Binary Search
@@ -50,8 +50,8 @@ const plans = {
     duration: "8 Months",
     level: "Beginner → Advanced",
     icon: <Trophy className="w-6 h-6" />,
-    color: "from-blue-500 to-cyan-500",
-    bgColor: "bg-gradient-to-br from-blue-50 to-cyan-50",
+    color: "from-red-700 to-red-700",
+    bgColor: "bg-white",
     content: `- Month 1: Basics of Programming (C++ / Java / Python)
 - Core Problem Solving + Logical Skills
 - Then follow Intermediate roadmap:
@@ -89,8 +89,8 @@ const plans = {
     duration: "4 Months",
     level: "Beginner → Intermediate",
     icon: <BookOpen className="w-6 h-6" />, // ✅ now valid
-    color: "from-green-500 to-teal-500",
-    bgColor: "bg-gradient-to-br from-green-50 to-teal-50",
+    color: "from-red-700 to-red-700",
+    bgColor: "bg-white",
    content: `- Month 1: Basics of Programming (C++ / Java / Python)
 - Core Problem Solving + Logical Skills
 - Then follow Intermediate roadmap:
@@ -128,8 +128,8 @@ const plans = {
     duration: "4 Months",
     level: "Intermediate → Advanced",
     icon: <Zap className="w-6 h-6" />,
-    color: "from-orange-500 to-red-500",
-    bgColor: "bg-gradient-to-br from-orange-50 to-red-50",
+    color: "from-red-700 to-red-700",
+    bgColor: "bg-white",
      content: `- Hashing(+ Arrays) + Prefix/Suffix - Concepts from Basics to Advanced
 - Two Pointer + Sliding Window
 - Binary Search
@@ -172,18 +172,18 @@ export default function CohortPlans() {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-indigo-50 via-white to-purple-50 py-16">
+    <div className="py-16">
       <div className="container mx-auto px-4">
         {/* Header Section */}
         <div className="text-center mb-16">
-          <div className="inline-block p-2 bg-gradient-to-r from-blue-100 to-purple-100 rounded-full mb-4">
+          <div className="inline-block p-2 bg-red-100 rounded-full mb-4">
             <div className="bg-white rounded-full px-4 py-2">
-              <span className="text-sm font-medium bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+              <span className="text-sm font-medium text-gray-900">
                 🚀 Transform Your Career
               </span>
             </div>
           </div>
-          <h1 className="text-5xl font-bold bg-gradient-to-r from-gray-800 to-gray-600 bg-clip-text text-transparent mb-6">
+          <h1 className="text-3xl md:text-4xl font-extrabold tracking-tight text-gray-900 mb-6">
             Choose Your Learning Journey
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
@@ -194,17 +194,17 @@ export default function CohortPlans() {
         </div>
 
         {/* Plans Grid */}
-        <div className="grid md:grid-cols-3 gap-8 mb-16">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
           {Object.entries(plans).map(([planName, planData], idx) => (
             <div
               key={idx}
-              className={`group ${planData.bgColor} rounded-3xl p-8 shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 cursor-pointer border border-white/50`}
+              className={`group ${planData.bgColor} flex flex-col rounded-2xl p-6 shadow-lg hover:shadow-md transition-all duration-500 transform cursor-pointer border border-gray-200`}
               onClick={() => openModal(planName)}
             >
               {/* Plan Header */}
               <div className="text-center mb-6">
                 <div
-                  className={`inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-r ${planData.color} text-white mb-4 group-hover:scale-110 transition-transform duration-300`}
+                  className={`inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-gradient-to-r ${planData.color} text-white mb-4 transition-transform duration-300`}
                 >
                   {planData.icon}
                 </div>
@@ -220,7 +220,7 @@ export default function CohortPlans() {
               </div>
 
               {/* Highlights */}
-              <div className="space-y-3 mb-6">
+              <div className="space-y-3 mb-6 flex-1">
                 {planData.highlights.map((highlight, i) => (
                   <div key={i} className="flex items-center gap-3">
                     <CheckCircle className="w-5 h-5 text-green-500 flex-shrink-0" />
@@ -233,7 +233,7 @@ export default function CohortPlans() {
 
               {/* CTA Button */}
               <button
-                className={`w-full py-3 px-6 bg-gradient-to-r ${planData.color} text-white font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 group-hover:scale-105`}
+                className={`w-full py-3 px-6 bg-gradient-to-r ${planData.color} text-white font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300`}
               >
                 View Complete Roadmap
               </button>
@@ -242,19 +242,19 @@ export default function CohortPlans() {
         </div>
 
         {/* Success Stats */}
-        <div className="bg-white/80 backdrop-blur-sm rounded-3xl p-8 shadow-lg border border-white/50">
-          <div className="grid md:grid-cols-4 gap-8 text-center">
+        <div className="bg-white/80 backdrop-blur-sm rounded-2xl p-8 shadow-lg border border-gray-200">
+          <div className="grid md:grid-cols-3 gap-8 text-center">
             <div>
-              <div className="text-3xl font-bold text-blue-600 mb-2">1158+</div>
+              <div className="text-3xl font-bold text-red-700 mb-2">1158+</div>
               <div className="text-gray-600">Students Placed</div>
             </div>
             <div>
-              <div className="text-3xl font-bold text-purple-600 mb-2">95%</div>
+              <div className="text-3xl font-bold text-red-700 mb-2">95%</div>
               <div className="text-gray-600">Success Rate</div>
             </div>
             
             <div>
-              <div className="text-3xl font-bold text-orange-600 mb-2">
+              <div className="text-3xl font-bold text-red-700 mb-2">
                 4.9/5
               </div>
               <div className="text-gray-600">Student Rating</div>
@@ -273,7 +273,7 @@ export default function CohortPlans() {
           ></div>
 
           {/* Modal Content */}
-          <div className="bg-white rounded-3xl shadow-2xl p-8 max-w-4xl w-full relative z-10 overflow-y-auto max-h-[90vh] border border-white/20">
+          <div className="bg-white rounded-2xl shadow-2xl p-8 max-w-4xl w-full relative z-10 overflow-y-auto max-h-[90vh] border border-white/20">
             {/* Modal Header */}
             <div className="flex items-start justify-between mb-8">
               <div>
