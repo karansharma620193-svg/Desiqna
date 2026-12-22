@@ -36,10 +36,10 @@ export default function CourseComparison() {
   ];
 
   return (
-    <div className="min-h-screen bg-gradient-to-r to-red-50 from-yellow-100 py-12 px-4">
-      <div className="max-w-4xl mx-auto">
-        <div className="text-center mb-12">
-          <h1 className="text-4xl font-bold text-gray-800 mb-4">
+    <div className="bg-gradient-to-r from-yellow-100 to-red-50 py-16 px-4" style={{ fontFamily: "Manrope, system-ui, sans-serif" }}>
+      <div className="max-w-5xl mx-auto">
+        <div className="text-center mb-10">
+          <h1 className="text-3xl md:text-4xl font-extrabold tracking-tight text-gray-900 mb-3">
             Special Cohort Features
           </h1>
           <p className="text-gray-600 text-lg">
@@ -47,18 +47,18 @@ export default function CourseComparison() {
           </p>
         </div>
 
-        <div className="bg-white rounded-2xl shadow-2xl overflow-hidden">
+        <div className="bg-white rounded-2xl border border-gray-200 shadow-xl overflow-hidden">
           <div className="overflow-x-auto">
             <table className="w-full">
               <thead>
-                <tr className="bg-gradient-to-r from-indigo-600 to-blue-600 text-white">
-                  <th className="py-6 px-6 text-left text-lg font-semibold">
+                <tr className="bg-gray-900 text-white">
+                  <th className="py-5 px-3 md:px-6 text-left text-sm md:text-base font-bold">
                     Features
                   </th>
-                  <th className="py-6 px-6 text-center text-lg font-semibold">
+                  <th className="py-5 px-3 md:px-6 text-center text-sm md:text-base font-bold">
                     Kumar K Sir's Cohort
                   </th>
-                  <th className="py-6 px-6 text-center text-lg font-semibold">
+                  <th className="py-5 px-3 md:px-6 text-center text-sm md:text-base font-bold">
                     Other Courses
                   </th>
                 </tr>
@@ -67,39 +67,39 @@ export default function CourseComparison() {
                 {comparisons.map((item, index) => (
                   <tr
                     key={index}
-                    className={`border-b border-gray-200 hover:bg-gray-50 transition-colors ${
+                    className={`border-b border-gray-200 last:border-0 hover:bg-yellow-50 transition-colors ${
                       index % 2 === 0 ? 'bg-white' : 'bg-gray-50'
                     }`}
                   >
-                    <td className="py-5 px-6 text-gray-800 font-medium">
+                    <td className="py-5 px-3 md:px-6 text-sm md:text-base text-gray-900 font-bold">
                       {item.feature}
                     </td>
-                    <td className="py-5 px-6 text-center">
+                    <td className="py-5 px-3 md:px-6 text-center">
                       {item.kumarK ? (
                         <div className="flex justify-center">
-                          <div className="bg-green-100 rounded-full p-2">
-                            <Check className="text-green-600 w-6 h-6" />
+                          <div className="bg-green-100 rounded-full p-1.5 md:p-2">
+                            <Check className="text-green-600 w-5 h-5" />
                           </div>
                         </div>
                       ) : (
                         <div className="flex justify-center">
-                          <div className="bg-red-100 rounded-full p-2">
-                            <X className="text-red-600 w-6 h-6" />
+                          <div className="bg-red-100 rounded-full p-1.5 md:p-2">
+                            <X className="text-red-600 w-5 h-5" />
                           </div>
                         </div>
                       )}
                     </td>
-                    <td className="py-5 px-6 text-center">
+                    <td className="py-5 px-3 md:px-6 text-center">
                       {item.others ? (
                         <div className="flex justify-center">
-                          <div className="bg-green-100 rounded-full p-2">
-                            <Check className="text-green-600 w-6 h-6" />
+                          <div className="bg-green-100 rounded-full p-1.5 md:p-2">
+                            <Check className="text-green-600 w-5 h-5" />
                           </div>
                         </div>
                       ) : (
                         <div className="flex justify-center">
-                          <div className="bg-red-100 rounded-full p-2">
-                            <X className="text-red-600 w-6 h-6" />
+                          <div className="bg-red-100 rounded-full p-1.5 md:p-2">
+                            <X className="text-red-600 w-5 h-5" />
                           </div>
                         </div>
                       )}
@@ -111,11 +111,7 @@ export default function CourseComparison() {
           </div>
         </div>
 
-        <div className="mt-8 text-center">
-          <button className="bg-gradient-to-r from-indigo-600 to-blue-600 text-white font-semibold py-4 px-8 rounded-lg shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-200">
-            Enroll in Kumar K Sir's Course
-          </button>
-        </div>
+        
       </div>
     </div>
   );
