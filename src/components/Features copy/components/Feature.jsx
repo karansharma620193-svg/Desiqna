@@ -7,7 +7,7 @@ function Feature({ p, h1, company, details, student, img }) {
       <div >
       <section className="mx-auto mb-2 max-w-screen-lg px-5 py-10 md:py-24">
         <section className="text-gray-600 body-font">
-          <h1 className="text-center font-bold text-gray-700 font-sans text-4xl mb-8 uppercase top-perfor">Coding Contest Acheiver</h1>
+          <h1 className="text-center font-bold text-gray-700 font-sans text-4xl mb-8 uppercase top-perfor">December Month Result </h1>
           <div className={`flex flex-col md:flex-row items-center justify-center gap-[7rem] border-2 border-gray-300 rounded-lg shadow-md  p-6 pic_gap`}>
             <div className="md:w-1/2 flex flex-col items-center md:items-start text-center ">
               <span className="text-3xl text-red-600 font-sans font-bold mb-4">
@@ -24,7 +24,7 @@ function Feature({ p, h1, company, details, student, img }) {
                   {student}
                 </span>
                 <span className="text-xl text-white dark: bg-blue-800 rounded-md p-3 font-bold flex items-center justify-center">
-                  <Link to={company}>View Post</Link>
+                  <Link to={company}>View Watch video</Link>
                 </span>
               </div>
             </div>

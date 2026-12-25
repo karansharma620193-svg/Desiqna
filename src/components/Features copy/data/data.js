@@ -1,6 +1,14 @@
 export const data = {
   user0: {
     id: 0,
+    p: "From Zero in Coding & Tier-3 College to All India Rank 31 in ICPC + CodeForces Expert + LeetCode Guardian",
+    h1: "Kumar K Student secures All India Rank 31 in ICPC + CodeForces Expert + LeetCode Guardian after 8 months of DSA/OA+CP Training",
+    student: "Om Tripathi",
+    company: "https://www.youtube.com/watch?v=PrgUImhr0Lk",
+    img: "om.jpg",
+  },
+  user1: {
+    id: 1,
     p: "Tier-4 College to get 2300+ rating on LeetCode",
     h1: "Kumar K Student become guardian on Leetcode and Expert on CodeForces + gets 2300+ rating on LeetCode after 8 months of DSA/OA Training",
     student: "Riya Das",
@@ -9,8 +17,8 @@ export const data = {
     img: "riya.png",
   },
 
-  user1: {
-    id: 1,
+  user2: {
+    id: 2,
     p: "Coding DSA Beginner to ICPC Regionalist 2025 in 1 year of training",
     h1: "Kumar K mentoring student — becomes ICPC Regionalist after 1 year of Daily Live Training for Hard Level DSA + OA + CP",
     student: "Sai Harsha",
@@ -19,8 +27,8 @@ export const data = {
     img: "./Photo/coding1.png",
   },
 
-  user2: {
-    id: 2,
+  user3: {
+    id: 3,
     p: "Coding beginner to World Rank 50/25000 in leetcode dsa contest",
     h1: "Student gets World Rank 50/25000 in LeetCode DSA Contest",
     student: "Vinit Tekwani",
@@ -29,24 +37,24 @@ export const data = {
     img: "vinit.jpg",
   },
 
-  user3: {
-    id: 3,
+  user4: {
+    id: 4,
     p: "Tier-4 College to 1800+ rating on Codechef",
     h1: "Student gets World Rank 92/25000 in CodeChef DSA Contest",
     student: "Karan Rana",
     img: "https://res.cloudinary.com/dg3djpzq2/image/upload/v1770724501/IMG_0068_b3a8yw.jpg",
   },
 
-  user4: {
-    id: 4,
+  user5: {
+    id: 5,
     p: "Coding Beginner to 1900+ rating on Leetcode",
     h1: "Student Crosses 1900+ rating on Leetcode",
     student: "Chinmay Gupta",
     img: "chinmay.jpg",
   },
 
-  user5: {
-    id: 5,
+  user6: {
+    id: 6,
     p: "Tier-3 College to 1900+ rating on Leetcode",
     h1: "Student gets World Rank 496/27K in LeetCode DSA Contest",
     student: "Ritesh Mangdare",
@@ -55,8 +63,8 @@ export const data = {
     img: "27.jpg",
   },
 
-  user6: {
-    id: 6,
+  user7: {
+    id: 7,
     p: "Coding beginner to World Rank 79/25000 in leetcode dsa contest",
     h1: "Student gets World Rank 79/27K in LeetCode DSA Contest",
     student: "Bimal Maity",
@@ -65,8 +73,8 @@ export const data = {
     img: "28.jpg",
   },
 
-  user7: {
-    id: 7,
+  user8: {
+    id: 8,
     p: "Coding beginner to World Rank 225/25000 in leetcode dsa contest",
     h1: "Student gets World Rank 225/27K in LeetCode DSA Contest",
     student: "Santanu Singha",
@@ -75,8 +83,8 @@ export const data = {
     img: "30.jpg",
   },
 
-  user8: {
-    id: 8,
+  user9: {
+    id: 9,
     p: "Tier-3 College to World Rank 400 in Leetcode contest",
     h1: "Student gets World Rank 400/25000 in Leetcode DSA Contest",
     student: "Jagan Balasubramanian",
@@ -85,8 +93,8 @@ export const data = {
     img: "jagan.jpg",
   },
 
-  user9: {
-    id: 9,
+  user10: {
+    id: 10,
     p: "Tier-3 College to 2200+ rating on LeetCode",
     h1: "Student gets 2200+ rating on LeetCode",
     student: "Rohit G.",
@@ -95,8 +103,8 @@ export const data = {
     img: "rohit.jpg",
   },
 
-  user10: {
-    id: 10,
+  user11: {
+    id: 11,
     p: "Tier-3 College to World Rank 675 in Leetcode contest",
     h1: "Student gets World Rank 675/25000 in Leetcode DSA Contest",
     student: "Nayan Kumar Jha",
@@ -105,8 +113,8 @@ export const data = {
     img: "nayan.jpg",
   },
 
-  user11: {
-    id: 11,
+  user12: {
+    id: 12,
     p: "Tier-3 College to World Rank 102 CodeChef and AIR 81",
     h1: "Student gets World Rank 102/25000 in CodeChef DSA Contest",
     student: "Aniket Agarwal",
@@ -115,8 +123,8 @@ export const data = {
     img: "anike.jpg",
   },
 
-  user12: {
-    id: 12,
+  user13: {
+    id: 13,
     p: "Coding Beginner to World Rank 365 in Leetcode Weekly contest",
     h1: "Student gets World Rank 365/25000 in Leetcode Contest",
     student: "SaiSri Angajala",
@@ -125,16 +133,16 @@ export const data = {
     img: "srisagesh.jpg",
   },
 
-  user13: {
-    id: 13,
+  user14: {
+    id: 14,
     p: "Coding Beginner to 2000+ rating on Codechef",
     h1: "Student gets 5 star rating at Codechef",
     student: "Aayush Saini",
     img: "Ayush.jpg",
   },
 
-  user14: {
-    id: 14,
+  user15: {
+    id: 15,
     p: "Kumar K student gets 2400+ rating on LeetCode and Expert rating on CodeForces",
     h1: "Kumar K Student become Guardian on Leetcode and Expert on CodeForces + gets 2400+ rating on LeetCode after 8 months of DSA/OA+CP Training",
     student: "Paras Yadav",

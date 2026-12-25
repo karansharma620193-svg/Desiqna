@@ -13,6 +13,7 @@ import YouTubeEmbed from "../Youtube";
 import CourseComparison from "../Comparison/Compare";
 import YouTubeEmbed1 from "../Youtube1";
 import YouTubeEmbed2 from "../Youtube2";
+import CPPage2 from "../Features copy/page2";
 
 const Lower = lazy(() => import("../Lower/Page"));
 const CPPage = lazy(() => import("../Features copy/page"));
@@ -345,7 +346,7 @@ function HeroSection() {
                 <li className="mb-6  md:items-start  leading-normal  text-md text-gray-900 font-sans font-bold">
                   <div className="flex items-start">
                     <FaArrowAltCircleRight className="text-orange-500 mt-1 mr-2 flex-shrink-0" />
-                     Winter Offer valid(till 25th Dec) on December Cohort : : <del className="text-red-600 text-2xl pl-2">₹ 10000</del> {"    "}
+                     Christmas Offer valid(till 25th Dec) on December Cohort : : <del className="text-red-600 text-2xl pl-2">₹ 10000</del> {"    "}
                     <span className="text-r ed-500 text-2xl ml-2">₹ 3300 </span>
                   </div>
                 </li>
@@ -502,7 +503,9 @@ function HeroSection() {
 
       <Suspense fallback={<></>}>
         <CourseComparison />
+         <CPPage2/>
         <RecPage1 />
+       
         {/* <OnetoOneMentoring/> */}
         <RecPage />
         <ImageCarousel />
