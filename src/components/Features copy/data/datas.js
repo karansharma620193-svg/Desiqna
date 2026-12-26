@@ -46,7 +46,7 @@ export const datas = {
 
   user4: {
     id: 4,
-    p: "3rd year college student Cracked Morgan Stanley Internship(₹1Lakh/Month) ",
+    p: "3rd year college student Cracks Morgan Stanley Internship(₹1Lakh/Month) ",
     h1: "Kumar K Mentoring Student cracked SDE- Internship Offer from Morgan Stanley after 8 months of advanced DSA(OA + CP + System Design) training.",
     company:
       "https://imgs.search.brave.com/MNYMP2zjebc4nequrXGlNpcUrT1DzlP3nsBny4WVT-0/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly8xMDAw/bG9nb3MubmV0L3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDIwLzAx/L01vcmdhbi1TdGFu/bGV5LUxvZ28tNTAw/eDI4MS5qcGc",
