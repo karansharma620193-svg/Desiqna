@@ -122,64 +122,70 @@ const testimonialData = [
     name: "Dec Student",
     profile: "#",
     isImage: true,
-    image: "./testimonials/2.jpeg" // Replace with actual image URL
+    image: "./testimonials/1.jpeg" // Replace with actual image URL
   },
   
   {
     name: "Dec Student",
     profile: "#",
     isImage: true,
-    image: "./testimonials/3.jpeg" // Replace with actual image URL
+    image: "./testimonials/2.jpeg" // Replace with actual image URL
   },
   {
     name: "Dp Student",
     profile: "#",
     isImage: true,
-    image: "./testimonials/4.jpeg" // Replace with actual image URL
+    image: "./testimonials/3.jpeg" // Replace with actual image URL
   },
 
+    {
+    name: "Dp Student",
+    profile: "#",
+    isImage: true,
+    image: "./testimonials/4.jpeg" // Replace with actual image URL
+  },
     {
     name: "Dp Student",
     profile: "#",
     isImage: true,
     image: "./testimonials/5.jpeg" // Replace with actual image URL
   },
-    {
-    name: "Dp Student",
-    profile: "#",
-    isImage: true,
-    image: "./testimonials/6.jpeg" // Replace with actual image URL
-  },
 
   
   {
      name: "Dp Student",
     profile: "#",
     isImage: true,
-      image: "./testimonials/7.jpeg" 
+      image: "./testimonials/6.jpeg" 
   },
  {
      name: "Dp Student",
     profile: "#",
     isImage: true,
-      image: "./testimonials/8.jpeg" 
+      image: "./testimonials/7.jpeg" 
   },
  {
     name: "Dp Student",
     profile: "#",
     isImage: true,
   
-      image: "./testimonials/9.jpeg" 
+      image: "./testimonials/8.jpeg" 
   },
    {
       name: "Dp Student",
     profile: "#",
     isImage: true,
    
-      image: "./testimonials/10.jpeg" 
+      image: "./testimonials/9.jpeg" 
   },
    {
      name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "./testimonials/10.jpeg" 
+  },
+   {
+      name: "Dp Student",
     profile: "#",
     isImage: true,
       image: "./testimonials/11.jpeg" 
@@ -188,50 +194,50 @@ const testimonialData = [
       name: "Dp Student",
     profile: "#",
     isImage: true,
+   
       image: "./testimonials/12.jpeg" 
   },
    {
       name: "Dp Student",
     profile: "#",
     isImage: true,
-   
+
       image: "./testimonials/13.jpeg" 
   },
    {
       name: "Dp Student",
     profile: "#",
     isImage: true,
-
       image: "./testimonials/14.jpeg" 
-  },
-   {
-      name: "Dp Student",
-    profile: "#",
-    isImage: true,
-      image: "./testimonials/15.jpeg" 
   },
    {
      name: "Dp Student",
     profile: "#",
     isImage: true,
-      image: "./testimonials/16.jpeg" 
+      image: "./testimonials/15.jpeg" 
   },
    {
       name: "Dp Student",
     profile: "#",
     isImage: true,
    
-      image: "./testimonials/17.jpeg" 
+      image: "./testimonials/16.jpeg" 
   },
     {
      name: "Dp Student",
     profile: "#",
     isImage: true,
   
-      image: "./testimonials/18.jpeg" 
+      image: "./testimonials/17.jpeg" 
   },
     {
       name: "Dp Student",
+    profile: "#",
+    isImage: true,
+      image: "./testimonials/18.jpeg" 
+  },
+    {
+     name: "Dp Student",
     profile: "#",
     isImage: true,
       image: "./testimonials/19.jpeg" 
@@ -243,7 +249,7 @@ const testimonialData = [
       image: "./testimonials/20.jpeg" 
   },
     {
-     name: "Dp Student",
+      name: "Dp Student",
     profile: "#",
     isImage: true,
       image: "./testimonials/21.jpeg" 
@@ -267,13 +273,13 @@ const testimonialData = [
       image: "./testimonials/24.jpeg" 
   },
     {
-      name: "Dp Student",
+     name: "Dp Student",
     profile: "#",
     isImage: true,
       image: "./testimonials/25.jpeg" 
   },
     {
-     name: "Dp Student",
+      name: "Dp Student",
     profile: "#",
     isImage: true,
       image: "./testimonials/26.jpeg" 
@@ -283,23 +289,17 @@ const testimonialData = [
     profile: "#",
     isImage: true,
       image: "./testimonials/27.jpeg" 
-  },
-    {
-      name: "Dp Student",
-    profile: "#",
-    isImage: true,
-      image: "./testimonials/28.jpeg" 
   }, {
       name: "Dp Student",
     profile: "#",
     isImage: true,
-      image: "./testimonials/29.jpeg" 
+      image: "./testimonials/28.jpeg" 
   },
   {
       name: "Dp Student",
     profile: "#",
     isImage: true,
-      image: "./testimonials/30.png" 
+      image: "./testimonials/29.png" 
   },
   {
       name: "Dp Student",
