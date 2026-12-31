@@ -491,7 +491,7 @@ function HeroSection() {
               <img
                 className="object-cover object-center rounded-md shadow-lg transition-transform duration-500 transform hover:scale-105"
                 alt="hero"
-                src="./Photo/Banner.png"
+                src="section2.jpg"
               />
               <YouTubeEmbed />
               <YouTubeEmbed1 />
